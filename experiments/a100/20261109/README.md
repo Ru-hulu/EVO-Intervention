@@ -11,7 +11,7 @@ This directory preserves the exact source versions and configurations read from 
 - `main`: Robometer, RoboBrain2.5, cross-model evaluations, shared data-preparation code, legacy Qwen/SimpleMem source snapshots, and downstream baseline experiment scripts/patches.
 - Other existing branches remain unchanged: no distinct A100 experiment snapshot was identified for them in this collection.
 
-The same `experiments/a100/20261109/` path exists on each updated branch. `manifest.json` lists only the files in that branch; `branch-map.json` locates all captured files across branches.
+The same `experiments/a100/20261109/` path exists on each updated branch. On `main`, `manifest.json` now includes the union of the original main and StreamForest archives; each file retains its original source-branch attribution and hashes. Other historical branches retain their branch-specific manifests. `branch-map.json` records the original placement of captured files across branches.
 
 ## Reproducing an experiment
 

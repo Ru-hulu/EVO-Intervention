@@ -1,0 +1,19 @@
+Continuation of group5-soc35-memory-fps-20261115 after the user's throughput request.
+Original inputs, source snapshot, checkpoint files and completed outputs remain immutable.
+The original queue stays paused. The new controller uses the original output tree.
+Execution manifest separately binds the CPU-prefetch wrapper, equivalence probes and
+measured per-GPU replica counts. Native batches and memory logic are unchanged.
+
+Start only after benchmark-status.json says completed, nine equivalence checks pass,
+the CPU interruption/resume test passes, and execution.json freezes new source hashes.
+Launch detached: python -m experiments.group5_throughput_20261115.controller
+Status and logs: /cache/cvpzhr/setup/group5-throughput-20261115/
+Cooperative pause: create pause-all in this setup. Never kill unrelated jobs.
+Do not restart the original controller. No new desktop schedules are required.
+
+Each GPU hosts only its measured replica count, with a single model type at a time.
+Episode histories remain separate. Per-GPU CUDA-context admission is serialized and
+explicitly maps host/container PID namespaces. Other tasks cause our workers to pause.
+No MPS, weight/precision change, attention change or larger inference batch is used.
+Once all remaining shards finish, the original report code verifies all 900 curves and
+585684 observations, and acceleration-audit.json verifies every preserved prefix.

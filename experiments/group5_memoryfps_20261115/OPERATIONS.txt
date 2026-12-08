@@ -1,0 +1,35 @@
+Group 5 native-memory frame-rate evaluation, delayed on A100 itself.
+
+Authorized rates: 30 / 24 / 18 / 12 / 6 FPS. Sixty native-30-FPS held-out
+trajectories, two per task; State16 / Order30 / Count14. Three corresponding
+SOC35 suite-finetuned one-epoch models, 900 curves and 585684 predictions.
+No augmentation, retraining, frame interpolation, or label recomputation.
+
+Setup: /cache/cvpzhr/setup/group5-soc35-memory-fps-20261115
+Output: /cache/cvpzhr/evaluations/group5-soc35-memory-fps-20261115
+Inputs: /cache/cvpzhr/setup/group5-native30-two-per-task-20261114
+
+Run CPU-only prepare and tests in an isolated code snapshot. The local heartbeat
+is scheduled for 2026-11-15 07:32:05 Asia/Shanghai; after it fires, start exactly
+one detached controller with --not-before set to the current remote time.
+Do not add another delay on the server.
+The first action after the deadline is rechecking frozen artifacts. Nine native
+GPU smoke tests must pass before 36 formal model/suite/trajectory shards are
+admitted. All five rates stay with a shard, avoiding per-rate model reloads.
+One process per idle GPU, up to four GPUs. Existing tasks are never killed.
+There is no desktop heartbeat, external agent invocation, cron or user session
+dependency. The queue process must remain on the running A100 server.
+
+status.json, schedule.json, queue.json and controller.log are operational entry
+points. pause-all requests cooperative resource release. A duplicate controller
+is refused by flock. Completed artifacts and partial prediction prefixes are
+validated before resuming. FoREST rebuilds vision memory from the already-seen
+prefix without overwriting saved predictions. Do not change a frozen code
+snapshot or inputs while active. Any required fix must preserve completed data
+and its recorded inference identity.
+
+Expected outputs: metrics.json, comparison.csv, episode_metrics.csv,
+predictions.csv, and fps*/MODEL/episodes/*.json containing original frame IDs,
+timestamps, targets, raw outputs, history audits, checkpoint identity and scores.
+Metrics retain both full-rate and common-6-FPS scoring; Pearson, Spearman, official
+RoboValue VS plus ER/C, equal trajectory aggregation and invalid-output counts.

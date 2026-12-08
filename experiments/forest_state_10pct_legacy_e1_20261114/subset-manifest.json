@@ -1,0 +1,240 @@
+{
+  "status": "passed",
+  "created": 1794650888.2096567,
+  "random_seed": 42,
+  "split": "train",
+  "suite": "State",
+  "sampling": "largest-remainder proportional allocation by task; random complete episodes within each task",
+  "requested_fraction": 0.1,
+  "selected_episodes": 35,
+  "selected_samples": 6381,
+  "actual_episode_fraction": 0.09943181818181818,
+  "actual_observation_fraction": 0.09255874673629243,
+  "tasks": {
+    "S04": {
+      "available": 40,
+      "selected": 4
+    },
+    "S05": {
+      "available": 40,
+      "selected": 4
+    },
+    "S06": {
+      "available": 40,
+      "selected": 4
+    },
+    "S12": {
+      "available": 28,
+      "selected": 3
+    },
+    "S13": {
+      "available": 28,
+      "selected": 3
+    },
+    "S14": {
+      "available": 28,
+      "selected": 3
+    },
+    "S15": {
+      "available": 39,
+      "selected": 4
+    },
+    "S16": {
+      "available": 28,
+      "selected": 3
+    },
+    "S17": {
+      "available": 26,
+      "selected": 2
+    },
+    "S18": {
+      "available": 27,
+      "selected": 2
+    },
+    "S19": {
+      "available": 28,
+      "selected": 3
+    }
+  },
+  "selected_episodes_manifest": [
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S04/battery_try_episode_000001",
+      "episode_id": "State/S04/battery_try_episode_000001",
+      "samples": 201
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S04/battery_try_episode_000007",
+      "episode_id": "State/S04/battery_try_episode_000007",
+      "samples": 203
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S04/battery_try_episode_000015",
+      "episode_id": "State/S04/battery_try_episode_000015",
+      "samples": 143
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S04/battery_try_episode_000017",
+      "episode_id": "State/S04/battery_try_episode_000017",
+      "samples": 144
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S05/blocks_ranking_try_episode_000006",
+      "episode_id": "State/S05/blocks_ranking_try_episode_000006",
+      "samples": 732
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S05/blocks_ranking_try_episode_000008",
+      "episode_id": "State/S05/blocks_ranking_try_episode_000008",
+      "samples": 168
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S05/blocks_ranking_try_episode_000014",
+      "episode_id": "State/S05/blocks_ranking_try_episode_000014",
+      "samples": 168
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S05/blocks_ranking_try_episode_000034",
+      "episode_id": "State/S05/blocks_ranking_try_episode_000034",
+      "samples": 311
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S06/rearrange_blocks_episode_000002",
+      "episode_id": "State/S06/rearrange_blocks_episode_000002",
+      "samples": 122
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S06/rearrange_blocks_episode_000005",
+      "episode_id": "State/S06/rearrange_blocks_episode_000005",
+      "samples": 120
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S06/rearrange_blocks_episode_000027",
+      "episode_id": "State/S06/rearrange_blocks_episode_000027",
+      "samples": 122
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S06/rearrange_blocks_episode_000037",
+      "episode_id": "State/S06/rearrange_blocks_episode_000037",
+      "samples": 122
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S12/evomind_S12_episode_000000",
+      "episode_id": "State/S12/evomind_S12_episode_000000",
+      "samples": 139
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S12/evomind_S12_episode_000002",
+      "episode_id": "State/S12/evomind_S12_episode_000002",
+      "samples": 146
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S12/evomind_S12_episode_000006",
+      "episode_id": "State/S12/evomind_S12_episode_000006",
+      "samples": 145
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S13/evomind_S13_episode_000007",
+      "episode_id": "State/S13/evomind_S13_episode_000007",
+      "samples": 167
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S13/evomind_S13_episode_000016",
+      "episode_id": "State/S13/evomind_S13_episode_000016",
+      "samples": 176
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S13/evomind_S13_episode_000019",
+      "episode_id": "State/S13/evomind_S13_episode_000019",
+      "samples": 170
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S14/evomind_S14_episode_000000",
+      "episode_id": "State/S14/evomind_S14_episode_000000",
+      "samples": 302
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S14/evomind_S14_episode_000006",
+      "episode_id": "State/S14/evomind_S14_episode_000006",
+      "samples": 231
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S14/evomind_S14_episode_000017",
+      "episode_id": "State/S14/evomind_S14_episode_000017",
+      "samples": 261
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S15/evomind_S15_episode_000014",
+      "episode_id": "State/S15/evomind_S15_episode_000014",
+      "samples": 147
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S15/evomind_S15_episode_000026",
+      "episode_id": "State/S15/evomind_S15_episode_000026",
+      "samples": 149
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S15/evomind_S15_episode_000028",
+      "episode_id": "State/S15/evomind_S15_episode_000028",
+      "samples": 157
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S15/evomind_S15_episode_000034",
+      "episode_id": "State/S15/evomind_S15_episode_000034",
+      "samples": 155
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S16/evomind_S16_episode_000008",
+      "episode_id": "State/S16/evomind_S16_episode_000008",
+      "samples": 118
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S16/evomind_S16_episode_000018",
+      "episode_id": "State/S16/evomind_S16_episode_000018",
+      "samples": 103
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S16/evomind_S16_episode_000025",
+      "episode_id": "State/S16/evomind_S16_episode_000025",
+      "samples": 107
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S17/evomind_S17_episode_000000",
+      "episode_id": "State/S17/evomind_S17_episode_000000",
+      "samples": 180
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S17/evomind_S17_episode_000024",
+      "episode_id": "State/S17/evomind_S17_episode_000024",
+      "samples": 142
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S18/evomind_S18_episode_000005",
+      "episode_id": "State/S18/evomind_S18_episode_000005",
+      "samples": 225
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S18/evomind_S18_episode_000025",
+      "episode_id": "State/S18/evomind_S18_episode_000025",
+      "samples": 183
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S19/evomind_S19_episode_000010",
+      "episode_id": "State/S19/evomind_S19_episode_000010",
+      "samples": 151
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S19/evomind_S19_episode_000013",
+      "episode_id": "State/S19/evomind_S19_episode_000013",
+      "samples": 133
+    },
+    {
+      "cache_path": "/cache/cvpzhr/datasets/forest-four-suites-clip-depth-5fps-20261114/train/State/S19/evomind_S19_episode_000022",
+      "episode_id": "State/S19/evomind_S19_episode_000022",
+      "samples": 138
+    }
+  ],
+  "validation_unchanged": true,
+  "original_labels_and_history_unchanged": true,
+  "labels_and_sample_manifest_hashes_verified": true,
+  "no_old_weights_loaded": true
+}
