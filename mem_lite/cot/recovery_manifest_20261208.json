@@ -1,0 +1,115 @@
+{
+  "schema": "local-experiment-code-recovery-v1",
+  "date": "2026-12-08",
+  "branch": "ForestCoT",
+  "parent_commit": "80a3bfaeb57db8b02c119a8e22984b43a8abf43e",
+  "files": [
+    {
+      "path": "mem_lite/README.md",
+      "sha256": "eec4398d803a671d4da401ba8d439b949b74cf0038dd789a80d578e386393d5b",
+      "kind": "cot_tracked_change"
+    },
+    {
+      "path": "mem_lite/datasets/m3_inputs.py",
+      "sha256": "2524bbdcabbf51492c114486b062a9fbd1dbe8847c632b8aa14e91cbdbf11705",
+      "kind": "cot_tracked_change"
+    },
+    {
+      "path": "mem_lite/evaluate.py",
+      "sha256": "9ccdb12615bb164b80914804b01847d2ea204cd7c8d12e89b32301018220ffa2",
+      "kind": "cot_tracked_change"
+    },
+    {
+      "path": "mem_lite/models/m3_predictor.py",
+      "sha256": "6c55d30c78f03c2add19d80adabd280b474e41a6da262df8048c85f26ac1136c",
+      "kind": "cot_tracked_change"
+    },
+    {
+      "path": "mem_lite/runtime.py",
+      "sha256": "79e4dac9d7bbb8131920eff681038b999f9fdf86fe40295e960ca7b95a2ebe42",
+      "kind": "cot_tracked_change"
+    },
+    {
+      "path": "mem_lite/train_stage3.py",
+      "sha256": "d71b9d523ef5fd3b0291630880a677f00324e4e276849fbb38926311f4862c1a",
+      "kind": "cot_tracked_change"
+    },
+    {
+      "path": "mem_lite/cot/README.md",
+      "sha256": "9d624502ddcac93ebd1dbb05a129476068d1974966ec90416d1003733683b71d",
+      "kind": "cot_source"
+    },
+    {
+      "path": "mem_lite/cot/__init__.py",
+      "sha256": "7c1f23a0397256eb01198dc60fc9766910248bf2f5a4c3de2a7e5970cd3839a8",
+      "kind": "cot_source"
+    },
+    {
+      "path": "mem_lite/cot/data.py",
+      "sha256": "f16837e5e45fb2bd0ae041a05ae7db99d949d74d7a89c3312904f1bb0e50f3a6",
+      "kind": "cot_source"
+    },
+    {
+      "path": "mem_lite/cot/evaluate.py",
+      "sha256": "4010898f252432619290ad0ddf863e0364a40fb93e4efb6bf70dd427ca7c628a",
+      "kind": "cot_source"
+    },
+    {
+      "path": "mem_lite/cot/model.py",
+      "sha256": "057b658b2ca127b8ea2b252051077b996a67ee78ffc6754223fd7546f5124ece",
+      "kind": "cot_source"
+    },
+    {
+      "path": "mem_lite/cot/prepare.py",
+      "sha256": "deec429608f1124bc7fe8794fe6ebaf792a61ce364a80c0c3819be7525921b11",
+      "kind": "cot_source"
+    },
+    {
+      "path": "mem_lite/cot/runtime.py",
+      "sha256": "2f2c511054211aa2f0ea32b385e7baa823e8e8b36bff034bab2f750651cfe265",
+      "kind": "cot_source"
+    },
+    {
+      "path": "mem_lite/configs/forest_cot_train.json",
+      "sha256": "355f770035534776ae2b6002c36f674fd52cada700512d7e00bbb210432c114c",
+      "kind": "cot_config_or_test"
+    },
+    {
+      "path": "mem_lite/tests/test_forest_cot.py",
+      "sha256": "fa7e8019853de83b2641edae7ad71c651fe57436e296fec527dfc12d9811fa3b",
+      "kind": "cot_config_or_test"
+    }
+  ],
+  "validation": {
+    "source_files": 15,
+    "python_syntax_passed": 12,
+    "json_parse_passed": 1,
+    "secret_pattern_hits": [],
+    "unresolved_experiment_imports": [],
+    "original_copy_hashes_unchanged": true,
+    "cpu_pytest_cases_passed": 59,
+    "command": "python -m pytest mem_lite/tests/test_forest_cot.py mem_lite/tests/test_m3_predictor.py mem_lite/tests/test_m3_data.py mem_lite/tests/test_stream_pipeline.py -q",
+    "execution_note": "55 passed initially; four video cases required installing PyAV 12.3.0 and then passed with --lf. No source changes between runs.",
+    "peft_warning": "PEFT 0.22.0 emits a Transformers<5.6 future-deprecation warning; checks passed with Transformers 5.3.0.",
+    "python": "3.12.13",
+    "dependencies": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "torch": "2.10.0",
+      "torchvision": "0.25.0",
+      "transformers": "5.3.0",
+      "peft": "0.22.0",
+      "pytest": "9.2.0",
+      "pillow": "13.0.0",
+      "av": "12.3.0",
+      "matplotlib": "3.11.2",
+      "pypdf": "7.3.0",
+      "reportlab": "5.1.3"
+    },
+    "gpu_inference_or_training_run": false
+  },
+  "notes": [
+    "Original local source bytes preserved.",
+    "Historical A100 paths and prerequisites are documented; datasets, labels, checkpoints and frozen runtime receipts remain external."
+  ]
+}

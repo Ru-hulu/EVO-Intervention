@@ -22,16 +22,14 @@ def adjacent_bin_targets(target_pt, num_bins=101):
     return targets
 
 
-class M3ProgressPredictor(nn.Module):
-    """只训练语言LoRA、独立历史投影和线性进度头；M3持有自己的冻结ViT。"""
+class ForestBackbone(nn.Module):
+    """进度头与文本任务共用原生三视角、Forest 注入和语言 LoRA。"""
 
     def __init__(
-        self, model_path, history_dim=None, num_bins=101, dtype=torch.bfloat16,
+        self, model_path, history_dim=None, dtype=torch.bfloat16,
         lora_rank=16, lora_alpha=32, lora_dropout=0.05, gradient_checkpointing=True,
     ):
         super().__init__()
-        if num_bins < 2:
-            raise ValueError("进度取值点至少需要2个")
         self.qwen = Qwen3_5ForConditionalGeneration.from_pretrained(
             model_path, dtype=dtype, attn_implementation="sdpa", local_files_only=True,
         )
@@ -53,31 +51,18 @@ class M3ProgressPredictor(nn.Module):
         hidden_size = self.qwen.config.text_config.hidden_size
         history_dim = history_dim or self.qwen.config.vision_config.out_hidden_size
         self.history_projection = nn.Linear(history_dim, hidden_size)
-        self.progress_head = nn.Linear(hidden_size, num_bins)
-        self.register_buffer("bin_centers", torch.linspace(0, 1, num_bins))
 
     def train(self, mode=True):
         super().train(mode)
         self.qwen.model.visual.eval()
         return self
 
-    def forward(self, batch, target_pt=None):
-        # 训练、缓存评估和在线推理共用精度策略，不依赖调用方的 autocast。
-        with torch.autocast(self.qwen.device.type, dtype=self.qwen.dtype, enabled=self.qwen.dtype != torch.float32):
-            return self._forward(batch, target_pt)
+    def precision_context(self):
+        return torch.autocast(self.qwen.device.type, dtype=self.qwen.dtype,
+                              enabled=self.qwen.dtype != torch.float32)
 
-    def _forward(self, batch, target_pt=None):
-        """接收M3Collator的batch；target_pt只计算软标签CE，不进入模型输入。
-
-        历史视为冻结输入；只投影固定容量张量内的有效 tokens。
-        不接状态文本解码器，不添加专家参考，不调用generate或词表输出头。
-        """
+    def multimodal_inputs(self, batch):
         ids, attention = batch["input_ids"], batch["attention_mask"]
-        targets = None
-        if target_pt is not None:
-            if target_pt.shape != (len(ids),):
-                raise ValueError("target_pt 必须与输入批次逐条对应，形状为 [batch_size]")
-            targets = adjacent_bin_targets(target_pt.to(ids.device), len(self.bin_centers))
         embeds = self.qwen.get_input_embeddings()(ids)
         history_mask = batch["history_mask"]
         valid = batch["history_valid_mask"]
@@ -91,11 +76,36 @@ class M3ProgressPredictor(nn.Module):
         position_ids, _ = self.qwen.model.get_rope_index(
             ids, batch["mm_token_type_ids"], image_grid_thw=batch["image_grid_thw"], attention_mask=attention,
         )
-        hidden = self.qwen.model(
-            inputs_embeds=embeds, attention_mask=attention, position_ids=position_ids,
-            pixel_values=batch["pixel_values"], image_grid_thw=batch["image_grid_thw"],
-            use_cache=False, return_dict=True,
-        ).last_hidden_state
+        return {"inputs_embeds": embeds, "attention_mask": attention, "position_ids": position_ids,
+                "pixel_values": batch["pixel_values"], "image_grid_thw": batch["image_grid_thw"]}
+
+
+class M3ProgressPredictor(ForestBackbone):
+    """原 Forest 分箱进度模型；不生成文本。"""
+
+    checkpoint_format = "mem-lite-streamforest-v1"
+    checkpoint_modules = ("history_projection", "progress_head")
+
+    def __init__(self, model_path, history_dim=None, num_bins=101, **kwargs):
+        if num_bins < 2:
+            raise ValueError("进度取值点至少需要2个")
+        super().__init__(model_path, history_dim=history_dim, **kwargs)
+        self.progress_head = nn.Linear(self.qwen.config.text_config.hidden_size, num_bins)
+        self.register_buffer("bin_centers", torch.linspace(0, 1, num_bins))
+
+    def forward(self, batch, target_pt=None):
+        with self.precision_context():
+            return self._forward(batch, target_pt)
+
+    def _forward(self, batch, target_pt=None):
+        ids, attention = batch["input_ids"], batch["attention_mask"]
+        targets = None
+        if target_pt is not None:
+            if target_pt.shape != (len(ids),):
+                raise ValueError("target_pt 必须与输入批次逐条对应，形状为 [batch_size]")
+            targets = adjacent_bin_targets(target_pt.to(ids.device), len(self.bin_centers))
+        hidden = self.qwen.model(**self.multimodal_inputs(batch), use_cache=False,
+                                 return_dict=True).last_hidden_state
         indices = torch.arange(ids.shape[1], device=ids.device).expand_as(attention)
         last = indices.masked_fill(attention == 0, -1).max(1).values
         pooled = hidden[torch.arange(len(ids), device=ids.device), last]

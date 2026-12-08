@@ -11,6 +11,7 @@ import torch
 from mem_lite.datasets.m3_dataset import M3Dataset
 from mem_lite.datasets.m3_inputs import M3Collator
 from mem_lite.runtime import StreamingProgressPredictor, load_checkpoint, to_device
+from mem_lite.train_stage3 import CHECKPOINT_FORMAT
 
 
 @torch.no_grad()
@@ -69,6 +70,8 @@ def main():
     parser.add_argument("--without-history", action="store_true", help="对同一检查点做移除历史的消融")
     args = parser.parse_args()
     model, processor, config = load_checkpoint(args.checkpoint, args.device, args.model_path)
+    if model.checkpoint_format != CHECKPOINT_FORMAT:
+        parser.error("文本检查点请使用 python -m mem_lite.cot.evaluate")
     dataset = M3Dataset(args.sample_files, config["model"]["history_dim"],
                         load_history=not (args.online or args.without_history))
     if dataset.history_source != config["history_source"] or dataset.history_capacity != config["history_capacity"]:

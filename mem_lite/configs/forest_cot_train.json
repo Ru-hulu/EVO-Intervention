@@ -1,0 +1,32 @@
+{
+  "prediction_mode": "multitask_text",
+  "model_path": null,
+  "sample_files": [],
+  "supervision_files": null,
+  "output_dir": "outputs/forest_cot",
+  "epochs": 3,
+  "max_steps": null,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 4,
+  "num_workers": 2,
+  "persistent_workers": true,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "max_pixels": 65536,
+  "max_sequence_length": 8192,
+  "log_every_steps": 10,
+  "save_every_steps": null,
+  "save_every_epochs": 3,
+  "keep_only_latest": true,
+  "seed": 42,
+  "generation": {"stage": 96, "progress": 16},
+  "model": {
+    "history_dim": null,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "gradient_checkpointing": true
+  },
+  "history_capacity": null
+}
