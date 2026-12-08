@@ -1,0 +1,273 @@
+{
+  "schema": "local-experiment-code-recovery-v1",
+  "date": "2026-12-08",
+  "branch": "externmem-histoken-streamforest",
+  "parent_commit": "b923359df97bc8a3f514664e8a5c8a3f6c703666",
+  "files": [
+    {
+      "path": "experiments/forest_order_10pct_legacy_e1_20261114/cache_worker.py",
+      "sha256": "e4c1ca625116d626e54761cf48d6d7fbd5ae1a100a9d425ae3ec7969c38f973a",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/forest_order_10pct_legacy_e1_20261114/pipeline.py",
+      "sha256": "b8a46f21b4a2ff13989f09abf9b0d5ea9a9598d33629d90da42fea6ba210b85b",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/forest_order_10pct_legacy_e1_20261114/prepare_run.py",
+      "sha256": "3ccb9afc060cc45d35b5b9de89809c5d11ca578b23453b49195a33a159fac790",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/forest_order_10pct_legacy_e1_20261114/run_training.py",
+      "sha256": "e271e9e78b453fee9b09db9f897281e2676290f77169df81bcfd924d3708ce7b",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/forest_order_35_legacy_e1_20261114/prepare_restart.py",
+      "sha256": "a8dad703de18a9b1002555c9573410cec931f6229c173c1e7f0f2abcde7c87a3",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/forest_order_35_legacy_e1_20261114/run_training.py",
+      "sha256": "e271e9e78b453fee9b09db9f897281e2676290f77169df81bcfd924d3708ce7b",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/forest_state_10pct_legacy_e1_20261114/prepare_subset.py",
+      "sha256": "0dd39042941cee2088f9e011d51d700130d6453fd5f7077e691511879a8f9d53",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/forest_state_10pct_legacy_e1_20261114/run_background.py",
+      "sha256": "f2644a7545e6400db9181aa3e22b5d08bf150ef8ce1d4478f1b74fe1bfe2e764",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/forest_state_legacy_e1_20261114/prepare_restart.py",
+      "sha256": "039b4a9d69029d5e22af117506017b4faffe6684614b339e00d28cbedba93307",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/forest_state_legacy_e1_20261114/run_background.py",
+      "sha256": "092f855d88b4cd14344507fcc2d64dd314f5ae962e331d865984cd186ceadc4d",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/results/calculate_mae.py",
+      "sha256": "9b8a47679419d256e08eb228c2569811d437edcf3e57bfe0493cae38078c0da7",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/results/render_dense_proposal.py",
+      "sha256": "1339fb01a6e0e27ea3f201e2da5cd9c606091318fffedf7f6b6f019328204c7d",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/results/render_summary.py",
+      "sha256": "af61da06065e31829ed1d5b45264865812be8f287abea9edfdea2eea8d6502d0",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/recovery_forest_drop_example_20261115/select_and_render.py",
+      "sha256": "f45aa0847951d847f9f52ed15d2a43b6e30d705c3a979d4bfceace804406e899",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/__init__.py",
+      "sha256": "098632bf4993ede8637f0098c93368b75852ad114b231633780f30797abd66d8",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/backend.py",
+      "sha256": "6367674831595604426e7c809d7c243c4681b0afa24b3ebfe03508297644e0ed",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/common.py",
+      "sha256": "79c8bb797f7af283da661a38c5e8dcef3c1133ecffeb8a2503140fe9c3893ed0",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/controller.py",
+      "sha256": "c9947bb9c24483938b3456c0c3c9ed67259a353ff6af9054fa9e11df179dfa35",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/images.py",
+      "sha256": "dbe091bd324218d69570835ee1b6ee1a44137b0e2cb46210c66eae45bb3c20bb",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/prepare.py",
+      "sha256": "5f47858b849291f6676caef740ab2f30ee0af6210218e3cedf4a3726b153a6cf",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/protocol.py",
+      "sha256": "69f4a5d7584288e11e0defedfdb9a86e0a31a4ae5ad9a7837c7cf523a0346dec",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/report.py",
+      "sha256": "43274b072ef258547f1feeac154e32d77a2d77d1acd01c62df87d35a4e78148f",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/test_protocol.py",
+      "sha256": "104c36a9aefbe65cc9d6d99774050aa81a3c56f64d7667c4537563d3a22d889a",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/worker.py",
+      "sha256": "b3526ad69bcc1735fc10012f7414540a2e269459cd9764f0b2960c145da1663a",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/__init__.py",
+      "sha256": "38e3a59e0cd01922ee5ae490a19798b9dae44f92f447659727f265bfd13b76ab",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/backend.py",
+      "sha256": "7fecf4875a12c9946e217e9ac061e6f6e1c6a90710b5cf0ec31094bd690e5f14",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/benchmark.py",
+      "sha256": "651a49a2b662f4d2a441f8ca3d00b263c200f8795a6a128c9ce5ab5bedf98f16",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/common.py",
+      "sha256": "96bba5714eb440b71bb5228e606fb11e7af4ccdead816a4de28e54531ffa58d7",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/controller.py",
+      "sha256": "1e3cd83b41f16a5d965a027d6b1ab14065aeffe71f996ff0e863204e95faf595",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/forest_steady.py",
+      "sha256": "7b0226e839466d26ff1b160cc1b4648e5335dc9532677ae8be8f41d12db06257",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/probe.py",
+      "sha256": "54d748b8429d0d0b461ad7499db898a5ab53ee6779e3d9f35ba41cc85bae7ce2",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/start_verified.py",
+      "sha256": "a9f9a4bd48d2e88a85aae02c32b20c2697c596874f5d655cff344314b0cdd759",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/test_resume.py",
+      "sha256": "7502ada7d573e9be9835147e758ab2c21b9836be31931719e1daccb4b883914e",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/worker.py",
+      "sha256": "eb0f2d9b9d34ec8959e4894daa5725557827cddcffa69dda3fda3819c4642fc2",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/o18_single_trajectory_20261114/render_stage_figure.py",
+      "sha256": "af6239b8df184b51882b888263be6366fda1c08e7201fa725af54457f2d0d626",
+      "kind": "audited_missing_python"
+    },
+    {
+      "path": "experiments/group5_memoryfps_20261115/OPERATIONS.txt",
+      "sha256": "f80c2612e888342955736c17a5031bb4738add7a75f17bd47c2a342e78d8b9c3",
+      "kind": "existing_operation_instructions"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/OPERATIONS.txt",
+      "sha256": "6de884dc19ea4879b1a31373a810470a86fcd707c6c9d75ffe602a3a5eec8c93",
+      "kind": "existing_operation_instructions"
+    },
+    {
+      "path": "experiments/forest_order_10pct_legacy_e1_20261114/subset-manifest.json",
+      "sha256": "db2ce419c5f6509c1e09556b70c533649399412c662af22c5c59ea049baa7ae4",
+      "kind": "historical_configuration"
+    },
+    {
+      "path": "experiments/forest_order_10pct_legacy_e1_20261114/progress-protocol.json",
+      "sha256": "a4d5e071e1f664284fb8229922aef99b5c049f51057002d64a7e9f232b3b9b7a",
+      "kind": "historical_configuration"
+    },
+    {
+      "path": "experiments/forest_order_35_legacy_e1_20261114/training.config.json",
+      "sha256": "075b644bd3b2e19cc213a28f1347ba6b7c5a7b7cba9d0f17c62a884571cf936f",
+      "kind": "historical_configuration"
+    },
+    {
+      "path": "experiments/forest_order_35_legacy_e1_20261114/subset-manifest.json",
+      "sha256": "9bf8e5c30db6631f68ac587740a810dcb4d81417cb8f409f5694f1d34e4d7ced",
+      "kind": "historical_configuration"
+    },
+    {
+      "path": "experiments/forest_state_10pct_legacy_e1_20261114/training.config.json",
+      "sha256": "c56fb693ab76992250868af55d04d226bd546d6a231a9266b85fe637248d541c",
+      "kind": "historical_configuration"
+    },
+    {
+      "path": "experiments/forest_state_10pct_legacy_e1_20261114/subset-manifest.json",
+      "sha256": "83c2cb01d5149d1f42eed48a156d4c2c0794b9236af3dbcf15707d208a8d6c64",
+      "kind": "historical_configuration"
+    },
+    {
+      "path": "experiments/forest_state_legacy_e1_20261114/training.config.json",
+      "sha256": "4831ebbc21fb7503a01a8de1ce677181fb1da3f1b103ab9b86a0b73a9a18dc60",
+      "kind": "historical_configuration"
+    },
+    {
+      "path": "experiments/LOCAL_CODE_RECOVERY_20261208.txt",
+      "sha256": "d6a6633c15b5993bede814a921b9f4de132ba89e38f3827537c0aa87bd5594f7",
+      "kind": "publication_documentation_or_portable_test"
+    },
+    {
+      "path": "experiments/group5_throughput_20261115/test_resume_portable.py",
+      "sha256": "cb82d81383e925e6ba6d3a7d347b6d1f7a3842a3373d218b112550d927baa899",
+      "kind": "publication_documentation_or_portable_test"
+    }
+  ],
+  "validation": {
+    "source_files": 46,
+    "python_syntax_passed": 36,
+    "json_parse_passed": 7,
+    "secret_pattern_hits": [],
+    "unresolved_experiment_imports": [],
+    "original_copy_hashes_unchanged": true,
+    "cpu_unittests_passed": 4,
+    "commands": [
+      "python -m unittest experiments.group5_memoryfps_20261115.test_protocol -v",
+      "python -m unittest experiments.group5_throughput_20261115.test_resume_portable -v"
+    ],
+    "density_evaluator_imports_passed": true,
+    "reporting_module_import_passed": true,
+    "python": "3.12.13",
+    "dependencies": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "torch": "2.10.0",
+      "torchvision": "0.25.0",
+      "transformers": "5.3.0",
+      "peft": "0.22.0",
+      "pytest": "9.2.0",
+      "pillow": "13.0.0",
+      "av": "12.3.0",
+      "matplotlib": "3.11.2",
+      "pypdf": "7.3.0",
+      "reportlab": "5.1.3"
+    },
+    "gpu_inference_or_training_run": false
+  },
+  "notes": [
+    "Original local source bytes preserved.",
+    "Historical A100 paths and prerequisites are documented; datasets, labels, checkpoints and frozen runtime receipts remain external."
+  ]
+}

@@ -1,0 +1,1435 @@
+{
+  "status": "prepared",
+  "random_seed": 42,
+  "fraction": 0.1,
+  "sampling_unit": "complete_episode",
+  "method": "proportional task allocation, minimum two per task",
+  "available_episodes": 524,
+  "selected_episodes": 53,
+  "actual_fraction": 0.10114503816793893,
+  "task_count": 16,
+  "tasks": {
+    "O01": {
+      "available": 40,
+      "selected": 4
+    },
+    "O02": {
+      "available": 40,
+      "selected": 4
+    },
+    "O03": {
+      "available": 40,
+      "selected": 4
+    },
+    "O05": {
+      "available": 40,
+      "selected": 4
+    },
+    "O06": {
+      "available": 40,
+      "selected": 4
+    },
+    "O07": {
+      "available": 40,
+      "selected": 4
+    },
+    "O08": {
+      "available": 24,
+      "selected": 2
+    },
+    "O09": {
+      "available": 28,
+      "selected": 3
+    },
+    "O10": {
+      "available": 28,
+      "selected": 3
+    },
+    "O11": {
+      "available": 27,
+      "selected": 3
+    },
+    "O12": {
+      "available": 28,
+      "selected": 3
+    },
+    "O13": {
+      "available": 25,
+      "selected": 2
+    },
+    "O14": {
+      "available": 28,
+      "selected": 3
+    },
+    "O15": {
+      "available": 28,
+      "selected": 3
+    },
+    "O16": {
+      "available": 40,
+      "selected": 4
+    },
+    "O18": {
+      "available": 28,
+      "selected": 3
+    }
+  },
+  "source_manifest": "/cache/cvpzhr/datasets/ProPriMem/Order/manifest.json",
+  "source_manifest_sha256": "c5245d91924c862b0fea17a3f1c57f24fb6c8ef0fc6392480468964cbb764c37",
+  "source_metadata_sha256": {
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/metadata.jsonl": "ba0311d7a5bda381c9175b35de1a9928fb416421407e540f50da377032defb51",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/metadata.jsonl": "397d668cfac7d34a372027c7136f1b7cf9d3b0fcff8ebe048bce64e73bd2265a",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/metadata.jsonl": "3785715a2443bfe274b261a9e288342d1a8e6db04861ffd81acee13a88f51146",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/metadata.jsonl": "dad465205143a475eb301627199ab3965b1bbcce53a437fad9ee5aadba8f13ba",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/metadata.jsonl": "5cffe9141f2097581e7228253d289017baf9504c8e69c66f26eb23688f77e084",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/metadata.jsonl": "fae3f65aa24cb12437df4e1d7d57010df233ca11ae1edba35780eac613322f82",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/08-enter_pin_sequence/metadata.jsonl": "54c5bb5469d978e8633f6d68c7f7eb0f1f0ccca4ca043045ad010e34a9e6b35b",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/metadata.jsonl": "b88c8d0cbe864695453326c1c62bd015da10f907227990506f9c369fe867b041",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/metadata.jsonl": "eaa76366ef45d6341e77947f67084a87fd9be63d86cf415c1deb222d38e2d230",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/metadata.jsonl": "fd85197d66f66543e71c2dfcc8e37d4f0649e74cc9c54a3a44a88c9dfd772307",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/metadata.jsonl": "c2475ca015b519d0198e4c43b51c7e51424153aca8351f56fe623d3bc8612f21",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/13-flip_cups_left_to_right/metadata.jsonl": "608c02a79d5a38ec03d4c473c3a28dac63c8f4f93a1401796855aac4ebe01a24",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/metadata.jsonl": "cb95dd4712603b9b84e9923828c3fc742590b5a8af0d3956b82c485f852e2a73",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/15-inspect_four_objects_left_to_right/metadata.jsonl": "4b89bc3961954ca14cf7819ee52fae60d18abfbbfe6fd486accad11512eb3c02",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/metadata.jsonl": "63c2eaca8c16475832274acc05fa238205005bd4a7bb494f58fb940f4c1ce526",
+    "/cache/cvpzhr/datasets/ProPriMem/Order/Order/18-inspect_three_spray_bottles_left_to_right/metadata.jsonl": "99aff55706f96d39ff63593687ca7bfe600699d8e052aba413aef76d84c1d4e8"
+  },
+  "validation_episodes": 133,
+  "validation_unchanged": true,
+  "missing_progress_keys": [
+    "Order/O15/evomind_O15_episode_000012",
+    "Order/O15/evomind_O15_episode_000003",
+    "Order/O15/evomind_O15_episode_000011",
+    "Order/O18/evomind_O18_episode_000023",
+    "Order/O18/evomind_O18_episode_000014",
+    "Order/O18/evomind_O18_episode_000017"
+  ],
+  "records": [
+    {
+      "key": "Order/O01/operate-drawers-in-sequence_episode_001001",
+      "suite": "Order",
+      "task_id": "O01",
+      "sample_id": "operate-drawers-in-sequence_episode_001001",
+      "split": "train",
+      "frames": 1666,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/main_view/episode_001001.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/left_view/episode_001001.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/right_view/episode_001001.mp4"
+      ],
+      "video_hashes": [
+        "6dad1e4ea8ca138966e7ad7f9d96226e912b80cabb0cce12ac02a5e1ce4314bb",
+        "7dc73583d41b3620427769f1d61d4c23f9c0ae9ee89b5e7f48d29b8ed336c2a5",
+        "8574f5532c7cd31767d85d1fccdcf5c7a4dac89fa6c3f8156dda4c9c83090ddf"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/progress/episode_001001.progress.csv",
+      "progress_sha256": "c5fb3f0df6632bbd93c61856b75d39f9fb44d68e2e374a1a486a70aa82e50177",
+      "task_prompt": "Pull open and close drawers 2",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O01/operate-drawers-in-sequence_episode_001001",
+      "metadata_sha256": "ba0311d7a5bda381c9175b35de1a9928fb416421407e540f50da377032defb51",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O01/operate-drawers-in-sequence_episode_001007",
+      "suite": "Order",
+      "task_id": "O01",
+      "sample_id": "operate-drawers-in-sequence_episode_001007",
+      "split": "train",
+      "frames": 1559,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/main_view/episode_001007.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/left_view/episode_001007.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/right_view/episode_001007.mp4"
+      ],
+      "video_hashes": [
+        "60137bf7e798f6f426cc70d0b07d792fd4ed5330bbc0eac6f7caca38e560c579",
+        "d1dc15f21763b9482531478be2c28e9424004232caffc7c5f3404fb1648af4cc",
+        "961530bcb8e5781c12b8ada6e26d92739fdb61a93c8a1180ca5a6e5d2371a099"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/progress/episode_001007.progress.csv",
+      "progress_sha256": "2944b831256a99607f1edf5a68e7ea82dff82a1012e5027f67d788a53c3219a6",
+      "task_prompt": "Pull open and close drawers 2",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O01/operate-drawers-in-sequence_episode_001007",
+      "metadata_sha256": "ba0311d7a5bda381c9175b35de1a9928fb416421407e540f50da377032defb51",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O01/operate-drawers-in-sequence_episode_001015",
+      "suite": "Order",
+      "task_id": "O01",
+      "sample_id": "operate-drawers-in-sequence_episode_001015",
+      "split": "train",
+      "frames": 1590,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/main_view/episode_001015.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/left_view/episode_001015.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/right_view/episode_001015.mp4"
+      ],
+      "video_hashes": [
+        "0a11d995943e3a659014ae70232b526a58da989f2d420454cf54bea740fd22ab",
+        "a9acf13c406e25b577cfc8d981045d6b5e798f28ac6b12b9f5a92b887467819d",
+        "bf13eb1af6a28593567d3ccd610db0e9ca8581e53127f01a099efc800c5c0eda"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/progress/episode_001015.progress.csv",
+      "progress_sha256": "23ee8e25007709b8bc6cc5bc7dcba04b5f80125f4e770bc95c2e8f8aeac1cf51",
+      "task_prompt": "Pull open and close drawers 2",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O01/operate-drawers-in-sequence_episode_001015",
+      "metadata_sha256": "ba0311d7a5bda381c9175b35de1a9928fb416421407e540f50da377032defb51",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O01/operate-drawers-in-sequence_episode_001017",
+      "suite": "Order",
+      "task_id": "O01",
+      "sample_id": "operate-drawers-in-sequence_episode_001017",
+      "split": "train",
+      "frames": 1743,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/main_view/episode_001017.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/left_view/episode_001017.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/videos/right_view/episode_001017.mp4"
+      ],
+      "video_hashes": [
+        "7d89024f5c9dbb0dc185913e5250c191fe3c6839ecc1148496b5d3a19eb7563f",
+        "4b6b5c19fdf60189d1b1d52b031874432ffd9c21918ed38daef3f6901ac9f767",
+        "7ff7c2f9f7fe87fbbee5b33de37e45c7592c19c8b34e50c53fabfa0535406396"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/01-open_close_drawers_in_sequence/progress/episode_001017.progress.csv",
+      "progress_sha256": "ecaf2e59e93dfa2856bbb573522ba3d8f2c41942b73eed6407dfe9056457fea9",
+      "task_prompt": "Pull open and close drawers 2",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O01/operate-drawers-in-sequence_episode_001017",
+      "metadata_sha256": "ba0311d7a5bda381c9175b35de1a9928fb416421407e540f50da377032defb51",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O02/enter-keypad-number-sequence_episode_000106",
+      "suite": "Order",
+      "task_id": "O02",
+      "sample_id": "enter-keypad-number-sequence_episode_000106",
+      "split": "train",
+      "frames": 606,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/main_view/episode_000106.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/left_view/episode_000106.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/right_view/episode_000106.mp4"
+      ],
+      "video_hashes": [
+        "c3b0faed5899d072c51a09d0d6c9a4b95a3e4508339623e4506d1e43c99c1590",
+        "d0e007fce59d7051cf77afed2d650d926d73b270e82944c73d5c0232cac5f2d8",
+        "3aae26e29805e24f472d963463eb55b82ebfb14b99d21d9273685d678786545b"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/progress/episode_000106.progress.csv",
+      "progress_sha256": "cf74d70c7b506f0be61c02d708ec6bdeeaebabb406f5ed13255901e5fc476ff7",
+      "task_prompt": "Press the numeric keypad",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O02/enter-keypad-number-sequence_episode_000106",
+      "metadata_sha256": "397d668cfac7d34a372027c7136f1b7cf9d3b0fcff8ebe048bce64e73bd2265a",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O02/enter-keypad-number-sequence_episode_000108",
+      "suite": "Order",
+      "task_id": "O02",
+      "sample_id": "enter-keypad-number-sequence_episode_000108",
+      "split": "train",
+      "frames": 636,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/main_view/episode_000108.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/left_view/episode_000108.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/right_view/episode_000108.mp4"
+      ],
+      "video_hashes": [
+        "fabd215d1f64760042e09feb1afaec7f1affc922de6cf2a9894469fab9809044",
+        "eff72be985d78fbd24fb3426a8296bdcf0658074451caca3d6a2f0ea39f2b30f",
+        "4883d0908ffb09a78565988f18aea52eec699886dd15213adef69808c6ff9e88"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/progress/episode_000108.progress.csv",
+      "progress_sha256": "4bc5a996cafe737f4f842d16ddb2bcd908a70b2c50c4f8ee4618061ebeee0f2f",
+      "task_prompt": "Press the numeric keypad",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O02/enter-keypad-number-sequence_episode_000108",
+      "metadata_sha256": "397d668cfac7d34a372027c7136f1b7cf9d3b0fcff8ebe048bce64e73bd2265a",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O02/enter-keypad-number-sequence_episode_000114",
+      "suite": "Order",
+      "task_id": "O02",
+      "sample_id": "enter-keypad-number-sequence_episode_000114",
+      "split": "train",
+      "frames": 559,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/main_view/episode_000114.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/left_view/episode_000114.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/right_view/episode_000114.mp4"
+      ],
+      "video_hashes": [
+        "3d770696e4133e4b18faa2722a7ab74ca7f5303eb8af144feb35e53a96868553",
+        "cd02e237db8adcf2cc24d26cb8e40ca7f47c4737467111ac91f6c6965ec01315",
+        "e500d2a2d838f2fc69d7ab10c2c0827363dc01005837102aa8c77b1a745ada7c"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/progress/episode_000114.progress.csv",
+      "progress_sha256": "854721f06dac54144c5b732d75f64e0811b82765c978682d7524368ce1419e15",
+      "task_prompt": "Press the numeric keypad",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O02/enter-keypad-number-sequence_episode_000114",
+      "metadata_sha256": "397d668cfac7d34a372027c7136f1b7cf9d3b0fcff8ebe048bce64e73bd2265a",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O02/enter-keypad-number-sequence_episode_000134",
+      "suite": "Order",
+      "task_id": "O02",
+      "sample_id": "enter-keypad-number-sequence_episode_000134",
+      "split": "train",
+      "frames": 603,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/main_view/episode_000134.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/left_view/episode_000134.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/videos/right_view/episode_000134.mp4"
+      ],
+      "video_hashes": [
+        "1a773e830139315d8eb9ac8484de82060ae773e2e40e161c2293e10246eb3c67",
+        "7aea42334c47461753ee292cf25bf9e7be5f97ebcce2a6bd35921608e2379b1d",
+        "c02e369d1f9e39169b13c9acce201a730aa5569ba565ce98a99527914d402c08"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/02-enter_number_sequence/progress/episode_000134.progress.csv",
+      "progress_sha256": "6d93a6bd5563806bea311ea68f142d37aa8f62401965be0a9bcb2f01c04bdd4c",
+      "task_prompt": "Press the numeric keypad",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O02/enter-keypad-number-sequence_episode_000134",
+      "metadata_sha256": "397d668cfac7d34a372027c7136f1b7cf9d3b0fcff8ebe048bce64e73bd2265a",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O03/swap-blocks_episode_001302",
+      "suite": "Order",
+      "task_id": "O03",
+      "sample_id": "swap-blocks_episode_001302",
+      "split": "train",
+      "frames": 425,
+      "fps": 25,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/main_view/episode_001302.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/left_view/episode_001302.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/right_view/episode_001302.mp4"
+      ],
+      "video_hashes": [
+        "9bf573f54cb48c55b1849a3c48e9d90ce6bf3e1819298ead9b5507c62726a4db",
+        "9dd4f0b346b2c705a9a168d86db33f80950962e83a45452a4b74eefceaa7d39f",
+        "f4f3e460fe364250a8eee0696a42fc06e5cc2b3a9f240c37d84940db21961154"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/progress/episode_001302.progress.csv",
+      "progress_sha256": "7bcb84375b3a6a1ddeaa3ed198c10835bc624d3624d1f8fb653db01e17618df0",
+      "task_prompt": "利用右侧的空垫子交换左、中两块积木的位置，每完成一次积木搬运后点击一次前方的确认按钮。",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O03/swap-blocks_episode_001302",
+      "metadata_sha256": "3785715a2443bfe274b261a9e288342d1a8e6db04861ffd81acee13a88f51146",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O03/swap-blocks_episode_001305",
+      "suite": "Order",
+      "task_id": "O03",
+      "sample_id": "swap-blocks_episode_001305",
+      "split": "train",
+      "frames": 426,
+      "fps": 25,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/main_view/episode_001305.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/left_view/episode_001305.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/right_view/episode_001305.mp4"
+      ],
+      "video_hashes": [
+        "b49a7a16769eeeec533d492f5e58d30df45fdf6f8e258b3bdfc609741c3cb063",
+        "eae32e76b5c8deadd7b99933d1766edc23ffc76a3710bce9050290fe04e43748",
+        "fd6ddf47eecf443dec6a7ef3643a0f9f009fe8a653ec9c20434a14e078cc732b"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/progress/episode_001305.progress.csv",
+      "progress_sha256": "53433bc823c2a990e78a2174d0ca3e5f3cbc0ae2a4d98102d8f1c31ab5b8077c",
+      "task_prompt": "Swap the two blocks using the empty mat, pressing the button after each move.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O03/swap-blocks_episode_001305",
+      "metadata_sha256": "3785715a2443bfe274b261a9e288342d1a8e6db04861ffd81acee13a88f51146",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O03/swap-blocks_episode_001327",
+      "suite": "Order",
+      "task_id": "O03",
+      "sample_id": "swap-blocks_episode_001327",
+      "split": "train",
+      "frames": 433,
+      "fps": 25,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/main_view/episode_001327.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/left_view/episode_001327.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/right_view/episode_001327.mp4"
+      ],
+      "video_hashes": [
+        "15020c2f66fe26316afdd7be52a7cba096f995cca66208104cad4e6205242afc",
+        "955e4b60c3bcce3c692c3a6872b48c8dd7fcdf6359319b670fc99698b367cc49",
+        "ad978ff2315b9dd2b031db2e2ba3d47f0cebb7d31ff0766e77caf3d6a73ca6c9"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/progress/episode_001327.progress.csv",
+      "progress_sha256": "6a1e623b9d663e361e1553866ed24f95dc3890bf5dfd353acfbb735b620b1597",
+      "task_prompt": "Swap the two blocks using the empty mat, pressing the button after each move.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O03/swap-blocks_episode_001327",
+      "metadata_sha256": "3785715a2443bfe274b261a9e288342d1a8e6db04861ffd81acee13a88f51146",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O03/swap-blocks_episode_001337",
+      "suite": "Order",
+      "task_id": "O03",
+      "sample_id": "swap-blocks_episode_001337",
+      "split": "train",
+      "frames": 434,
+      "fps": 25,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/main_view/episode_001337.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/left_view/episode_001337.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/videos/right_view/episode_001337.mp4"
+      ],
+      "video_hashes": [
+        "be22216a7dce791e0a268072177bd0cb5fa079cb38a65db9e8c0c20b0c654692",
+        "7057334c7d048cf904080c594f794563809d1b9d2bde82f8b5193cd07509fa2e",
+        "4103f1d384c1441cff5a74e154c42cfe67c1c3613f8ab2e6661d7c702755096d"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/03-swap_blocks_with_confirmation/progress/episode_001337.progress.csv",
+      "progress_sha256": "7e408aa5e697499470e12f188abbf4c92bac77db643b4f476120199d5098d661",
+      "task_prompt": "Swap the two blocks using the empty mat, pressing the button after each move.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O03/swap-blocks_episode_001337",
+      "metadata_sha256": "3785715a2443bfe274b261a9e288342d1a8e6db04861ffd81acee13a88f51146",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O05/agibot_beta_392_648713_head_color",
+      "suite": "Order",
+      "task_id": "O05",
+      "sample_id": "agibot_beta_392_648713_head_color",
+      "split": "train",
+      "frames": 4734,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/main_view/episode_648713.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/left_view/episode_648713.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/right_view/episode_648713.mp4"
+      ],
+      "video_hashes": [
+        "cc7a2f63eebde4b3cbc2be1e9d265f56e98556b07567fa57c5ec4a4687cc8861",
+        "46905623356a691c13814e2256bd3dcb724b4110b853189d77706c5e3b86fbcc",
+        "3ad02d01fea2b00d7cd6afe5e5b417fa9b91ef1b1a11a6ebac3e37c17561b182"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/progress/episode_648713.progress.csv",
+      "progress_sha256": "0001e51c1ab30702a3da842231cf9dd6ff1e79e07ccfb457e8028bc16fa9e761",
+      "task_prompt": "Brush water bottle",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O05/agibot_beta_392_648713_head_color",
+      "metadata_sha256": "dad465205143a475eb301627199ab3965b1bbcce53a437fad9ee5aadba8f13ba",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O05/agibot_beta_392_648985_head_color",
+      "suite": "Order",
+      "task_id": "O05",
+      "sample_id": "agibot_beta_392_648985_head_color",
+      "split": "train",
+      "frames": 3873,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/main_view/episode_648985.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/left_view/episode_648985.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/right_view/episode_648985.mp4"
+      ],
+      "video_hashes": [
+        "5ce1724365df742c60c7208d2433d7582a4acdd54abb2e38f1e8f4da20508c2a",
+        "bf12871135091f6aa53ce017b37a8990d0daff9c13bbc09d6b9ad32060235be6",
+        "e708c01a3d45e4f63a914056565ec33ad7b3ebeff6615d0c13837497ae11370b"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/progress/episode_648985.progress.csv",
+      "progress_sha256": "8d33763f8fbc40ccdb404cf89b9f7c34da2334a62aeef42e08976e3dda749e69",
+      "task_prompt": "Brush water bottle",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O05/agibot_beta_392_648985_head_color",
+      "metadata_sha256": "dad465205143a475eb301627199ab3965b1bbcce53a437fad9ee5aadba8f13ba",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O05/agibot_beta_392_650511_head_color",
+      "suite": "Order",
+      "task_id": "O05",
+      "sample_id": "agibot_beta_392_650511_head_color",
+      "split": "train",
+      "frames": 3357,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/main_view/episode_650511.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/left_view/episode_650511.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/right_view/episode_650511.mp4"
+      ],
+      "video_hashes": [
+        "1000fb997d82b4a4609639af98820c27c8756cbd06336141b4be7b81054fd916",
+        "92945e0ce7bd12b91b4c5cf3bc95a16c23532758410709155dbc71ee9e86fb04",
+        "edc936222a1970f4cfa2395f7f647af9acb6c7a0e6297e6ca51788b1f465bdbc"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/progress/episode_650511.progress.csv",
+      "progress_sha256": "2ec0fbfd629e1d3880e06fcf1e5a1f0462eb2e74f280321267339490ba79bc1b",
+      "task_prompt": "Brush water bottle",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O05/agibot_beta_392_650511_head_color",
+      "metadata_sha256": "dad465205143a475eb301627199ab3965b1bbcce53a437fad9ee5aadba8f13ba",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O05/agibot_beta_392_650535_head_color",
+      "suite": "Order",
+      "task_id": "O05",
+      "sample_id": "agibot_beta_392_650535_head_color",
+      "split": "train",
+      "frames": 3468,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/main_view/episode_650535.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/left_view/episode_650535.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/videos/right_view/episode_650535.mp4"
+      ],
+      "video_hashes": [
+        "12905d46bd9c8256527370de063a17abd515359a65a0cc6b4ee26c7da3fb9151",
+        "86c4770860d19d0485144fa1a6175e069046352c5c8fd66be771fec7d23f3e79",
+        "bce9c34700aeab5b33290feb35a5908e84a9b625b0fd0bbb6a0d94b344130052"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/05-brush_water_bottle/progress/episode_650535.progress.csv",
+      "progress_sha256": "c0a088ee63861f4aafb5f2132c4dd5726612741196f2e9a44c81cb7483b40610",
+      "task_prompt": "Brush water bottle",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O05/agibot_beta_392_650535_head_color",
+      "metadata_sha256": "dad465205143a475eb301627199ab3965b1bbcce53a437fad9ee5aadba8f13ba",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O06/agibot_beta_578_852536_head_color",
+      "suite": "Order",
+      "task_id": "O06",
+      "sample_id": "agibot_beta_578_852536_head_color",
+      "split": "train",
+      "frames": 2141,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/main_view/episode_852536.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/left_view/episode_852536.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/right_view/episode_852536.mp4"
+      ],
+      "video_hashes": [
+        "280f042fc87bd196bf89491ba860666d00648320241baf054dae3a08e240191e",
+        "5e5ebcc847d49448fdf47631777260125804fa559d5414b05c1e2aff827fcc57",
+        "82c07a97d3d0008d15aa8af16a49f82cf678e6b31d57e7bf7edafb87c2411b88"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/progress/episode_852536.progress.csv",
+      "progress_sha256": "3128876047af4a629e6859c131f87c25b5cd9b21f6fb21dd3bd65391101b5f35",
+      "task_prompt": "Disinfect the shelves with a sanitizing gun.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O06/agibot_beta_578_852536_head_color",
+      "metadata_sha256": "5cffe9141f2097581e7228253d289017baf9504c8e69c66f26eb23688f77e084",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O06/agibot_beta_578_865389_head_color",
+      "suite": "Order",
+      "task_id": "O06",
+      "sample_id": "agibot_beta_578_865389_head_color",
+      "split": "train",
+      "frames": 1323,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/main_view/episode_865389.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/left_view/episode_865389.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/right_view/episode_865389.mp4"
+      ],
+      "video_hashes": [
+        "499aa723e8206dc21639e915e4126d0240accfda692df2a4fc83acde4bcaa66e",
+        "b12807270dbbfb659e0febb3289e7bf6632a6922488b1577ab03a26ccb64fd95",
+        "d360e39293bdb37f8c2a2edd134d7230864d29ab1e0fac6c332dbc00325239ef"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/progress/episode_865389.progress.csv",
+      "progress_sha256": "67f77d69a968dbaba0669f265eae15fd9ffce17adced4cd44947434725f09243",
+      "task_prompt": "Disinfect the shelves with a sanitizing gun.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O06/agibot_beta_578_865389_head_color",
+      "metadata_sha256": "5cffe9141f2097581e7228253d289017baf9504c8e69c66f26eb23688f77e084",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O06/agibot_beta_578_865840_head_color",
+      "suite": "Order",
+      "task_id": "O06",
+      "sample_id": "agibot_beta_578_865840_head_color",
+      "split": "train",
+      "frames": 1494,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/main_view/episode_865840.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/left_view/episode_865840.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/right_view/episode_865840.mp4"
+      ],
+      "video_hashes": [
+        "92bd968933c7f24a266d500cf90c7a25c48af48aee3397657038b72615ee7d1a",
+        "d89d529eda780b2f5b049e0556aea1adca65669ecb76ca371849f2b541fff51f",
+        "97a32809d4c221e06db0c91f1e1d32002e81ca979c2864b5c992213312ad87b2"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/progress/episode_865840.progress.csv",
+      "progress_sha256": "4e9b776115d7a434d3282423beb9fd1e9c50ec05535f400f71629457c9ee4e28",
+      "task_prompt": "Disinfect the shelves with a sanitizing gun.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O06/agibot_beta_578_865840_head_color",
+      "metadata_sha256": "5cffe9141f2097581e7228253d289017baf9504c8e69c66f26eb23688f77e084",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O06/agibot_beta_578_866229_head_color",
+      "suite": "Order",
+      "task_id": "O06",
+      "sample_id": "agibot_beta_578_866229_head_color",
+      "split": "train",
+      "frames": 1609,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/main_view/episode_866229.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/left_view/episode_866229.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/videos/right_view/episode_866229.mp4"
+      ],
+      "video_hashes": [
+        "51c1caf7015720906eb8d5242af3468342a59744bce7b9ab4a14e9e1824570fa",
+        "742f2205c8b324a5bbdeec6589b5f28d3c7bf2fd348adf311ab779d3ac9fca87",
+        "dd1c8b2bd4b5e0977f1d5175847735bb4f2c9a9e1561c47d2b52e8725eb678cc"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/06-disinfect_shelves/progress/episode_866229.progress.csv",
+      "progress_sha256": "684c561ce1a5ceb1b3cc6413013b3c9a830ab35a7dfd708ea850e3367acbefa2",
+      "task_prompt": "Disinfect the shelves with a sanitizing gun.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O06/agibot_beta_578_866229_head_color",
+      "metadata_sha256": "5cffe9141f2097581e7228253d289017baf9504c8e69c66f26eb23688f77e084",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O07/agibot_beta_440_685433_head_color",
+      "suite": "Order",
+      "task_id": "O07",
+      "sample_id": "agibot_beta_440_685433_head_color",
+      "split": "train",
+      "frames": 3095,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/main_view/episode_685433.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/left_view/episode_685433.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/right_view/episode_685433.mp4"
+      ],
+      "video_hashes": [
+        "cf6f25fdeeac0953475358e0e6ecaec0e9d60fdc1c0d6e76aae6fdb0ae7d4e5e",
+        "bcbbda351a6537a12498b81312038af203000569e3555d1c3bbfe5eb3212fc80",
+        "756810118d50bc94b47528967d33c3d6af52028fc3e0f19b12d67d640f721a33"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/progress/episode_685433.progress.csv",
+      "progress_sha256": "ccb54b1fce1a02c2f201cebe717f15dbe5c85b5c48512545364d9ba3573056f8",
+      "task_prompt": "Iron clothes",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O07/agibot_beta_440_685433_head_color",
+      "metadata_sha256": "fae3f65aa24cb12437df4e1d7d57010df233ca11ae1edba35780eac613322f82",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O07/agibot_beta_440_685571_head_color",
+      "suite": "Order",
+      "task_id": "O07",
+      "sample_id": "agibot_beta_440_685571_head_color",
+      "split": "train",
+      "frames": 2574,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/main_view/episode_685571.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/left_view/episode_685571.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/right_view/episode_685571.mp4"
+      ],
+      "video_hashes": [
+        "9fa3bc55036aaf04a588b2f32148203b79de001731d8e2cfe0c2480018481690",
+        "c9b2b3a33e780f100ca4f51642e16d6309cb0910aa3bad99debc4b366616e82b",
+        "dbe20025bbf3a5ef711e93a8011ccefa9708b7d88b7aefab50963460d2cfb035"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/progress/episode_685571.progress.csv",
+      "progress_sha256": "3d9043c771ff5fbf52bbfcc033b4bed95e35552a751c7e4982ba922ec110e206",
+      "task_prompt": "Iron clothes",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O07/agibot_beta_440_685571_head_color",
+      "metadata_sha256": "fae3f65aa24cb12437df4e1d7d57010df233ca11ae1edba35780eac613322f82",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O07/agibot_beta_475_698297_head_color",
+      "suite": "Order",
+      "task_id": "O07",
+      "sample_id": "agibot_beta_475_698297_head_color",
+      "split": "train",
+      "frames": 2767,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/main_view/episode_698297.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/left_view/episode_698297.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/right_view/episode_698297.mp4"
+      ],
+      "video_hashes": [
+        "99013827cf6c8167dbf176c41b831fb9b4ce30c765490619474a62c54088ff22",
+        "dd1df2384d99d59f15fdbbd3f70d23a855e93c99aa2d8d316897065688e0a272",
+        "ab8e8b73a3652de40a4e2f281726c6c437bd45d669abe1bd11e5ecb389295a9e"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/progress/episode_698297.progress.csv",
+      "progress_sha256": "7ca5b411c4b1adf0f4fef52e902ff1ae3f195ba73b9f3e4a3c914c9030eb975d",
+      "task_prompt": "Ironing Clothes",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O07/agibot_beta_475_698297_head_color",
+      "metadata_sha256": "fae3f65aa24cb12437df4e1d7d57010df233ca11ae1edba35780eac613322f82",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O07/agibot_beta_475_698543_head_color",
+      "suite": "Order",
+      "task_id": "O07",
+      "sample_id": "agibot_beta_475_698543_head_color",
+      "split": "train",
+      "frames": 2718,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/main_view/episode_698543.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/left_view/episode_698543.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/videos/right_view/episode_698543.mp4"
+      ],
+      "video_hashes": [
+        "d9744ae57cae11126fdddbf7368638c93012f32f60701ab754febf9c213e0744",
+        "5a7cbba602e00c1be8ad356d7d37a47bea526d6f62e13589e62859d980fa314e",
+        "02044ebe34033ebee072385611bc48d809e0b24ca0dc10f246b0904f7b9328bb"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/07-iron_clothes/progress/episode_698543.progress.csv",
+      "progress_sha256": "cf441d6418ba3681f6d863e2e378b93e71372c2e46a9f4b38f90dab6c1120a15",
+      "task_prompt": "Ironing Clothes",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O07/agibot_beta_475_698543_head_color",
+      "metadata_sha256": "fae3f65aa24cb12437df4e1d7d57010df233ca11ae1edba35780eac613322f82",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O08/evomind_O08_episode_000014",
+      "suite": "Order",
+      "task_id": "O08",
+      "sample_id": "evomind_O08_episode_000014",
+      "split": "train",
+      "frames": 614,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/08-enter_pin_sequence/videos/main_view/episode_000014.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/08-enter_pin_sequence/videos/left_view/episode_000014.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/08-enter_pin_sequence/videos/right_view/episode_000014.mp4"
+      ],
+      "video_hashes": [
+        "a3b1092d6370e3a758d4cda75899e11c3e0120e8d6e97e80aef330cc3972ac2b",
+        "09eaf73738fa961667c11c5953b37d543a0d4f11f491dd8744efa6049950c0da",
+        "8f5a5e450ddc526e421c6e32201fdceef0976b4a5035a454e08fdfab92d9c2cb"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/08-enter_pin_sequence/progress/episode_000014.progress.csv",
+      "progress_sha256": "652ea655311d19923b4813e8cc9601d6c0b0fc6c90ce9b3e801a82fcb0bea199",
+      "task_prompt": "Press the number 1 3 3 7 in the exact order",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O08/evomind_O08_episode_000014",
+      "metadata_sha256": "54c5bb5469d978e8633f6d68c7f7eb0f1f0ccca4ca043045ad010e34a9e6b35b",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O08/evomind_O08_episode_000018",
+      "suite": "Order",
+      "task_id": "O08",
+      "sample_id": "evomind_O08_episode_000018",
+      "split": "train",
+      "frames": 626,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/08-enter_pin_sequence/videos/main_view/episode_000018.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/08-enter_pin_sequence/videos/left_view/episode_000018.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/08-enter_pin_sequence/videos/right_view/episode_000018.mp4"
+      ],
+      "video_hashes": [
+        "0c07aa53a00a5700de70548af7d36efcd04ad364659c14fb11445ec952d93cb6",
+        "2a591ab362cde6e1216c18d8e2b17073ab298fb0e0a7473cd63759297f0a5da2",
+        "f9cb0eda8a22521afc98fe5efdb62419808166000b834444706b5706d6db3888"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/08-enter_pin_sequence/progress/episode_000018.progress.csv",
+      "progress_sha256": "ea18acffcde2418aec8391be488b7f6425088a67f5c89dfa3ac8834bddbc3caf",
+      "task_prompt": "Press the number 1 3 3 7 in the exact order",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O08/evomind_O08_episode_000018",
+      "metadata_sha256": "54c5bb5469d978e8633f6d68c7f7eb0f1f0ccca4ca043045ad010e34a9e6b35b",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O09/evomind_O09_episode_000008",
+      "suite": "Order",
+      "task_id": "O09",
+      "sample_id": "evomind_O09_episode_000008",
+      "split": "train",
+      "frames": 859,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/videos/main_view/episode_000008.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/videos/left_view/episode_000008.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/videos/right_view/episode_000008.mp4"
+      ],
+      "video_hashes": [
+        "a132fa9a18db92e1de6f5fe2c419487e281bc88be847af067fa65d9f3bf4935b",
+        "abb3d20eb0e858ee1414b198445568294631c791b5675228c074763c06aa45a2",
+        "2703df73a921c926a912d73e3d1f1439140a371f82592e16e2e78ba51c260974"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/progress/episode_000008.progress.csv",
+      "progress_sha256": "085b436b562991ddc1e19c1559da7f3ebc2993932ca8c6182661a3e7bcccd54d",
+      "task_prompt": "Press the leftmost button first, then the rightmost button, followed by the middle button, and finally press the leftmost button again. Follow this exact order, pressing only one button at a time.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O09/evomind_O09_episode_000008",
+      "metadata_sha256": "b88c8d0cbe864695453326c1c62bd015da10f907227990506f9c369fe867b041",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O09/evomind_O09_episode_000025",
+      "suite": "Order",
+      "task_id": "O09",
+      "sample_id": "evomind_O09_episode_000025",
+      "split": "train",
+      "frames": 872,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/videos/main_view/episode_000025.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/videos/left_view/episode_000025.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/videos/right_view/episode_000025.mp4"
+      ],
+      "video_hashes": [
+        "6c78e323ae6fa35cced20da34e7ed7c7b73294ee6701e0ef4985e31619d94a7e",
+        "811810f4bc92b94f3fb179316aa498bacb545fc2a606f070ccfc6377efac68e2",
+        "5b02cb11fc751d1bc9134bcaf85eb3e536ea6744e689016a75f3a499a420b85c"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/progress/episode_000025.progress.csv",
+      "progress_sha256": "b4b72fec46c788b81f1cec3d4f3acbc21ee08bd995eb56d855a995255e1a91af",
+      "task_prompt": "Press the leftmost button first, then the rightmost button, followed by the middle button, and finally press the leftmost button again. Follow this exact order, pressing only one button at a time.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O09/evomind_O09_episode_000025",
+      "metadata_sha256": "b88c8d0cbe864695453326c1c62bd015da10f907227990506f9c369fe867b041",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O09/evomind_O09_episode_000027",
+      "suite": "Order",
+      "task_id": "O09",
+      "sample_id": "evomind_O09_episode_000027",
+      "split": "train",
+      "frames": 880,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/videos/main_view/episode_000027.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/videos/left_view/episode_000027.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/videos/right_view/episode_000027.mp4"
+      ],
+      "video_hashes": [
+        "86b978eb220186d1fbe8b1af455731b9ff21d85e238178fafd18f9a384a3e33a",
+        "feb239bceee2af0b5556fa7e149a94ac7328fab5ee6c48b98328d3095999bc35",
+        "11278c5956ef336697a37a59d8529d6239088e1bee788f03200620f29a549475"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/09-press_buttons_in_hidden_order/progress/episode_000027.progress.csv",
+      "progress_sha256": "bc14d47c920cddbaa5c94cbe7b6714ea9810d8558729cd6d29fd60dc94eed1da",
+      "task_prompt": "Press the leftmost button first, then the rightmost button, followed by the middle button, and finally press the leftmost button again. Follow this exact order, pressing only one button at a time.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O09/evomind_O09_episode_000027",
+      "metadata_sha256": "b88c8d0cbe864695453326c1c62bd015da10f907227990506f9c369fe867b041",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O10/evomind_O10_episode_000000",
+      "suite": "Order",
+      "task_id": "O10",
+      "sample_id": "evomind_O10_episode_000000",
+      "split": "train",
+      "frames": 684,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/videos/main_view/episode_000000.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/videos/left_view/episode_000000.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/videos/right_view/episode_000000.mp4"
+      ],
+      "video_hashes": [
+        "03cc027a0082a5acdf72b2d06280fa08a66c393c838d083b4e742153dbbe61f6",
+        "5cbaedb5d3352c85481659d55005b15b9dcd571573a92aed3a27421fef3eacf0",
+        "7252d87bf586ccf13d50c0804e50c9d6b0424c29fff5a8607623db74f9e6cf4f"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/progress/episode_000000.progress.csv",
+      "progress_sha256": "5122c7e8f84787a633045768c159b40c03ed847b3a3afa00c18a1c9d1bbe13ac",
+      "task_prompt": "Tap the cups in the following order: right, left, middle, right, and middle.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O10/evomind_O10_episode_000000",
+      "metadata_sha256": "eaa76366ef45d6341e77947f67084a87fd9be63d86cf415c1deb222d38e2d230",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O10/evomind_O10_episode_000024",
+      "suite": "Order",
+      "task_id": "O10",
+      "sample_id": "evomind_O10_episode_000024",
+      "split": "train",
+      "frames": 512,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/videos/main_view/episode_000024.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/videos/left_view/episode_000024.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/videos/right_view/episode_000024.mp4"
+      ],
+      "video_hashes": [
+        "44d7430c2403afed68198e2ff3a52859eb63dbbc49c44ad4a91cf78700585323",
+        "40d6186fb7f3147e8013fd4bf1c0099b942a71c152113e30ada892ac96c9895d",
+        "c89e27a75afd9f2d18def6c6eeb515f4045203b7460a28901c4eae0260b41a6d"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/progress/episode_000024.progress.csv",
+      "progress_sha256": "0dae6f998f944ac70e5b4e2f8b54fa16a94f04285a934e401da5b347c302416c",
+      "task_prompt": "Tap the cups in the following order: right, left, middle, right, and middle.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O10/evomind_O10_episode_000024",
+      "metadata_sha256": "eaa76366ef45d6341e77947f67084a87fd9be63d86cf415c1deb222d38e2d230",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O10/evomind_O10_episode_000025",
+      "suite": "Order",
+      "task_id": "O10",
+      "sample_id": "evomind_O10_episode_000025",
+      "split": "train",
+      "frames": 566,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/videos/main_view/episode_000025.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/videos/left_view/episode_000025.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/videos/right_view/episode_000025.mp4"
+      ],
+      "video_hashes": [
+        "0d3ed2709373c5fa37aff57f25ce7b3ad056d7ab5a28a7772cd790f047371510",
+        "be0136b642607ac639dd6da437623da12c8eb4a7bd2a0c77fd64698dff9f5953",
+        "9b9154f0b4226efc9692b6689bde97183051b8384067c29df40db4a1e986cb1b"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/10-tap_cups_in_sequence/progress/episode_000025.progress.csv",
+      "progress_sha256": "bd7d7269236a8a732d4ec4f83e6fa72842e001808d814cefd1e2b8ccd7dba2fb",
+      "task_prompt": "Tap the cups in the following order: right, left, middle, right, and middle.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O10/evomind_O10_episode_000025",
+      "metadata_sha256": "eaa76366ef45d6341e77947f67084a87fd9be63d86cf415c1deb222d38e2d230",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O11/evomind_O11_episode_000005",
+      "suite": "Order",
+      "task_id": "O11",
+      "sample_id": "evomind_O11_episode_000005",
+      "split": "train",
+      "frames": 1345,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/videos/main_view/episode_000005.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/videos/left_view/episode_000005.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/videos/right_view/episode_000005.mp4"
+      ],
+      "video_hashes": [
+        "b7f18fdd7f18be275f1d59bbedeef7c285facff1be78a9a6b05233706b481206",
+        "0e50d450afa4c58fdfc4c98347346ef499be0d08a18402d30d93748647a00184",
+        "2ca11a60327b53593c5aa77c1283ff27b7ac92e4a5385ae964595b304f65f591"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/progress/episode_000005.progress.csv",
+      "progress_sha256": "88dd9b1dceef506730810e65164391ff1b4a7ccb49bc51ad72f3435ac8946c66",
+      "task_prompt": "Move the red, green, and blue toy blocks to the center one at a time, following the specified color order. After moving each block to the center, return it to its original position before moving on to the next block.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O11/evomind_O11_episode_000005",
+      "metadata_sha256": "fd85197d66f66543e71c2dfcc8e37d4f0649e74cc9c54a3a44a88c9dfd772307",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O11/evomind_O11_episode_000013",
+      "suite": "Order",
+      "task_id": "O11",
+      "sample_id": "evomind_O11_episode_000013",
+      "split": "train",
+      "frames": 1309,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/videos/main_view/episode_000013.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/videos/left_view/episode_000013.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/videos/right_view/episode_000013.mp4"
+      ],
+      "video_hashes": [
+        "b02e64eea68d1663887266ba184c83bc0d46d0c89b9f553e69f05f4ab8b2a6be",
+        "e8740ae79871988a4465d3230eed333527680eae730a913e6bb4aa50c9d24d7f",
+        "d4bca3c64b7e5be0e59a389125a6ba06dcf69e02f75594a7b6e5791a878e74ec"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/progress/episode_000013.progress.csv",
+      "progress_sha256": "907ca1a9ea1c184bba98711617911759fa49f8a113e3d0b9d679813c1554f1fa",
+      "task_prompt": "Move the red, green, and blue toy blocks to the center one at a time, following the specified color order. After moving each block to the center, return it to its original position before moving on to the next block.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O11/evomind_O11_episode_000013",
+      "metadata_sha256": "fd85197d66f66543e71c2dfcc8e37d4f0649e74cc9c54a3a44a88c9dfd772307",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O11/evomind_O11_episode_000022",
+      "suite": "Order",
+      "task_id": "O11",
+      "sample_id": "evomind_O11_episode_000022",
+      "split": "train",
+      "frames": 1453,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/videos/main_view/episode_000022.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/videos/left_view/episode_000022.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/videos/right_view/episode_000022.mp4"
+      ],
+      "video_hashes": [
+        "af4fb9d314928e7d206ff8e28f6bbae653798cb954addd2ae4cc961128395994",
+        "b5d4231b5c679bec119e8d61de07cf1a4c0de3e7c114ce1a8e536e9da2f2ed4e",
+        "b47af60528129bc8bbe14600c0cf4be492d19252367bce943d57184159466a91"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/11-move_blocks_in_sequence_and_return/progress/episode_000022.progress.csv",
+      "progress_sha256": "cc5cd317ad5925d2a15c1369decf09b992d529c1be6ac7c932bb9d86ffe39cc1",
+      "task_prompt": "Move the red, green, and blue toy blocks to the center one at a time, following the specified color order. After moving each block to the center, return it to its original position before moving on to the next block.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O11/evomind_O11_episode_000022",
+      "metadata_sha256": "fd85197d66f66543e71c2dfcc8e37d4f0649e74cc9c54a3a44a88c9dfd772307",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O12/evomind_O12_episode_000004",
+      "suite": "Order",
+      "task_id": "O12",
+      "sample_id": "evomind_O12_episode_000004",
+      "split": "train",
+      "frames": 997,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/videos/main_view/episode_000004.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/videos/left_view/episode_000004.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/videos/right_view/episode_000004.mp4"
+      ],
+      "video_hashes": [
+        "e9c9acc0c641f22d522c799cbe58684db3bb4f35fb53eab4a879b009c9fb0423",
+        "828facfd085705a165770b3093abb7c0894c13eac863cf2acdc52adfac81e5ee",
+        "f87ac1e976d724cc9fd80aae9666c7701ab26628d71cdc9cc07f8ba910c67c2f"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/progress/episode_000004.progress.csv",
+      "progress_sha256": "ab0615d2cbbfcc759ae24bc4e6ff62845eca17920f145319d0fd0577bb8eef84",
+      "task_prompt": "Starting from the top and moving downward, open each drawer and then close it completely before proceeding to the next one.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O12/evomind_O12_episode_000004",
+      "metadata_sha256": "c2475ca015b519d0198e4c43b51c7e51424153aca8351f56fe623d3bc8612f21",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O12/evomind_O12_episode_000008",
+      "suite": "Order",
+      "task_id": "O12",
+      "sample_id": "evomind_O12_episode_000008",
+      "split": "train",
+      "frames": 1025,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/videos/main_view/episode_000008.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/videos/left_view/episode_000008.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/videos/right_view/episode_000008.mp4"
+      ],
+      "video_hashes": [
+        "78fa325985f22dd5d6d48fbc49b4265701e9740690f67a18d4ff2aeaff95e96e",
+        "ebc415e0aee2f75730d6406215e67f379c1ae93ba045a21abec6793c2d0816b4",
+        "8895ada4d4bfdcb7f40a8e21bedf6def23466c121c2a607920d6cd5f17504430"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/progress/episode_000008.progress.csv",
+      "progress_sha256": "dbf569703ae531c4555d7d55bc9c70b21ba97a15ca6f7fd6845ed74c7b371a8b",
+      "task_prompt": "Starting from the top and moving downward, open each drawer and then close it completely before proceeding to the next one.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O12/evomind_O12_episode_000008",
+      "metadata_sha256": "c2475ca015b519d0198e4c43b51c7e51424153aca8351f56fe623d3bc8612f21",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O12/evomind_O12_episode_000010",
+      "suite": "Order",
+      "task_id": "O12",
+      "sample_id": "evomind_O12_episode_000010",
+      "split": "train",
+      "frames": 935,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/videos/main_view/episode_000010.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/videos/left_view/episode_000010.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/videos/right_view/episode_000010.mp4"
+      ],
+      "video_hashes": [
+        "f94288345677bbe2aa75510732e1e66e6c27c9b2b3cb6659dc051438d715eae2",
+        "7b6c8b675af87caaa7bd89574b051be78a950f144cfb0fd7a3617ebe9f0dacf2",
+        "83e10ab28a22f35a16259dae1bff987da796a08eb81219ab5facc3a46ba52599"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/12-open_close_drawers_top_to_bottom/progress/episode_000010.progress.csv",
+      "progress_sha256": "68e4c00d80a397fc4535861522232f9c542768b13824ad11d168384f405b4b4e",
+      "task_prompt": "Starting from the top and moving downward, open each drawer and then close it completely before proceeding to the next one.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O12/evomind_O12_episode_000010",
+      "metadata_sha256": "c2475ca015b519d0198e4c43b51c7e51424153aca8351f56fe623d3bc8612f21",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O13/evomind_O13_episode_000006",
+      "suite": "Order",
+      "task_id": "O13",
+      "sample_id": "evomind_O13_episode_000006",
+      "split": "train",
+      "frames": 1865,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/13-flip_cups_left_to_right/videos/main_view/episode_000006.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/13-flip_cups_left_to_right/videos/left_view/episode_000006.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/13-flip_cups_left_to_right/videos/right_view/episode_000006.mp4"
+      ],
+      "video_hashes": [
+        "a405f6e97b9df05ea1d954ec169727ec57e29f0dbd9f9034fa981f1e63e4c836",
+        "882df5d78bbecc6ccd77d97343ef835f9916be527b55270d2f21af66af8d8393",
+        "0c5be308ee09ff1546210f923877ab23fe328f329f77684d99515febb0e9c66d"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/13-flip_cups_left_to_right/progress/episode_000006.progress.csv",
+      "progress_sha256": "a109007559d8dd0123d564c3e55318bc8a782f09cc2bb9b34aa90dab454d8b3e",
+      "task_prompt": "Flip the three cups one at a time from left to right. Turn each cup over and then flip it back to its original orientation before moving on to the next cup.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O13/evomind_O13_episode_000006",
+      "metadata_sha256": "608c02a79d5a38ec03d4c473c3a28dac63c8f4f93a1401796855aac4ebe01a24",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O13/evomind_O13_episode_000024",
+      "suite": "Order",
+      "task_id": "O13",
+      "sample_id": "evomind_O13_episode_000024",
+      "split": "train",
+      "frames": 1451,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/13-flip_cups_left_to_right/videos/main_view/episode_000024.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/13-flip_cups_left_to_right/videos/left_view/episode_000024.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/13-flip_cups_left_to_right/videos/right_view/episode_000024.mp4"
+      ],
+      "video_hashes": [
+        "1b9a9ad2d0ef67a21267933160cf9e409b6e801272143491fdc1716855906c42",
+        "92eb46693fb1ab9722a08aa922644c4a72ba8b166ab214c2ed080d5817d4451f",
+        "f0676a5ae9115410027e8bf1af5d57b33012855e40cd0bca00d4b029879b35bf"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/13-flip_cups_left_to_right/progress/episode_000024.progress.csv",
+      "progress_sha256": "1fae82d1599329a0481b538d97a80c03a14c8e873dabcde8a8b4d19193149633",
+      "task_prompt": "Flip the three cups one at a time from left to right. Turn each cup over and then flip it back to its original orientation before moving on to the next cup.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O13/evomind_O13_episode_000024",
+      "metadata_sha256": "608c02a79d5a38ec03d4c473c3a28dac63c8f4f93a1401796855aac4ebe01a24",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O14/evomind_O14_episode_000002",
+      "suite": "Order",
+      "task_id": "O14",
+      "sample_id": "evomind_O14_episode_000002",
+      "split": "train",
+      "frames": 1023,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/videos/main_view/episode_000002.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/videos/left_view/episode_000002.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/videos/right_view/episode_000002.mp4"
+      ],
+      "video_hashes": [
+        "c1cdc3194fca6456b9bdba757a5e3c5bcba845aef33fcc3b704cb7806708f30a",
+        "bd0647eddd77a80c9c844654ae63280d07205a2e810c226759f77b8af297ab5f",
+        "77a253c8e6b9857413f964211987d2df2c4d785cb302cf7e0dd9c78e87ed3aa6"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/progress/episode_000002.progress.csv",
+      "progress_sha256": "3994ca9d42898c2fa5212cf9fd9d5338519bfc9f77b8b77824e4ebf789a7b062",
+      "task_prompt": "From left to right, pick up each cup one at a time to inspect its bottom, then return it to its original position before moving on to the next cup.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O14/evomind_O14_episode_000002",
+      "metadata_sha256": "cb95dd4712603b9b84e9923828c3fc742590b5a8af0d3956b82c485f852e2a73",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O14/evomind_O14_episode_000003",
+      "suite": "Order",
+      "task_id": "O14",
+      "sample_id": "evomind_O14_episode_000003",
+      "split": "train",
+      "frames": 1101,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/videos/main_view/episode_000003.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/videos/left_view/episode_000003.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/videos/right_view/episode_000003.mp4"
+      ],
+      "video_hashes": [
+        "b285c4429cfc8d15f80d7e5366500b23f6567b94790b9444f78c9ebfae007681",
+        "608141e39b46d7aeee12142c317cb00f715d8e13aec0ae2d6591c5a4b6601a12",
+        "7a27b75b34bce34dab25b1be8a2ab110b6262ae19769fa08651b13d77010310b"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/progress/episode_000003.progress.csv",
+      "progress_sha256": "204af2e1ed3abf7201ce4181a74fc41bdb82be5690cf10dcef5e753e5d8855c2",
+      "task_prompt": "From left to right, pick up each cup one at a time to inspect its bottom, then return it to its original position before moving on to the next cup.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O14/evomind_O14_episode_000003",
+      "metadata_sha256": "cb95dd4712603b9b84e9923828c3fc742590b5a8af0d3956b82c485f852e2a73",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O14/evomind_O14_episode_000010",
+      "suite": "Order",
+      "task_id": "O14",
+      "sample_id": "evomind_O14_episode_000010",
+      "split": "train",
+      "frames": 1035,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/videos/main_view/episode_000010.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/videos/left_view/episode_000010.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/videos/right_view/episode_000010.mp4"
+      ],
+      "video_hashes": [
+        "f00aff9f2124fd4d32f764f81e0f09aa697abb64728fdde7baaca662ac5d2dd8",
+        "3a1d833b57345fb79fee351894b7ed4deb7704277a5e92837fdf61a091c14bfd",
+        "5a3b53ee57e68b8321f42b4a8b80a6d06356e0d6bae6d2248b45c7962639c869"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/14-inspect_cup_bottoms_left_to_right/progress/episode_000010.progress.csv",
+      "progress_sha256": "4ad3f783c75de0f612e7ac615bed74cdeb5b952e638e2c230888a39c18f56323",
+      "task_prompt": "From left to right, pick up each cup one at a time to inspect its bottom, then return it to its original position before moving on to the next cup.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O14/evomind_O14_episode_000010",
+      "metadata_sha256": "cb95dd4712603b9b84e9923828c3fc742590b5a8af0d3956b82c485f852e2a73",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O15/evomind_O15_episode_000003",
+      "suite": "Order",
+      "task_id": "O15",
+      "sample_id": "evomind_O15_episode_000003",
+      "split": "train",
+      "frames": 805,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/15-inspect_four_objects_left_to_right/videos/main_view/episode_000003.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/15-inspect_four_objects_left_to_right/videos/left_view/episode_000003.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/15-inspect_four_objects_left_to_right/videos/right_view/episode_000003.mp4"
+      ],
+      "video_hashes": [
+        "ff17aa2e0d12c716f153576f4a1f62d4a6d284c073347e2e9bffb6b57d676414",
+        "929be81191aa945fe3a0e4fa2008948b5d01382a06ca71a6bc5772e535ff2688",
+        "99ce243f87c55e363f2b25d10d2020192dc166c6b473f03d441b05259d6612a5"
+      ],
+      "progress_path": "/cache/cvpzhr/setup/forest-order-10pct-legacy-e1-20261114/labels/Order/O15/evomind_O15_episode_000003/episode_000003.progress.csv",
+      "progress_sha256": null,
+      "task_prompt": "Inspect four objects from left to right and return each to its original position.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O15/evomind_O15_episode_000003",
+      "metadata_sha256": "4b89bc3961954ca14cf7819ee52fae60d18abfbbfe6fd486accad11512eb3c02",
+      "generate_missing_progress": true
+    },
+    {
+      "key": "Order/O15/evomind_O15_episode_000011",
+      "suite": "Order",
+      "task_id": "O15",
+      "sample_id": "evomind_O15_episode_000011",
+      "split": "train",
+      "frames": 866,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/15-inspect_four_objects_left_to_right/videos/main_view/episode_000011.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/15-inspect_four_objects_left_to_right/videos/left_view/episode_000011.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/15-inspect_four_objects_left_to_right/videos/right_view/episode_000011.mp4"
+      ],
+      "video_hashes": [
+        "0f1c0b2260cad77d814db87c9699a82916d460dc2106c1611c112a829f311dcd",
+        "8008e45d9acc4c04331f2ff27cd419acfa774ca93839278457fb5acb3b9e7d52",
+        "0ac2ec0781437899caf3eab4e106fd6937e9e53819e571768c3e675f7f8e6ae4"
+      ],
+      "progress_path": "/cache/cvpzhr/setup/forest-order-10pct-legacy-e1-20261114/labels/Order/O15/evomind_O15_episode_000011/episode_000011.progress.csv",
+      "progress_sha256": null,
+      "task_prompt": "Inspect four objects from left to right and return each to its original position.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O15/evomind_O15_episode_000011",
+      "metadata_sha256": "4b89bc3961954ca14cf7819ee52fae60d18abfbbfe6fd486accad11512eb3c02",
+      "generate_missing_progress": true
+    },
+    {
+      "key": "Order/O15/evomind_O15_episode_000012",
+      "suite": "Order",
+      "task_id": "O15",
+      "sample_id": "evomind_O15_episode_000012",
+      "split": "train",
+      "frames": 810,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/15-inspect_four_objects_left_to_right/videos/main_view/episode_000012.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/15-inspect_four_objects_left_to_right/videos/left_view/episode_000012.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/15-inspect_four_objects_left_to_right/videos/right_view/episode_000012.mp4"
+      ],
+      "video_hashes": [
+        "386856d1c1a8c64681bf61e9cbe943564c276ecf669f3926cbdf0041e524e5c5",
+        "8d504abcb2991c881163ec00f97cbcb3b9cbff521b3d4198b7688f80fa2f02eb",
+        "52b595ce8005254c0cfcc8a95ee3ddc9a3656b095f9f76750398763bb36012f9"
+      ],
+      "progress_path": "/cache/cvpzhr/setup/forest-order-10pct-legacy-e1-20261114/labels/Order/O15/evomind_O15_episode_000012/episode_000012.progress.csv",
+      "progress_sha256": null,
+      "task_prompt": "Inspect four objects from left to right and return each to its original position.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O15/evomind_O15_episode_000012",
+      "metadata_sha256": "4b89bc3961954ca14cf7819ee52fae60d18abfbbfe6fd486accad11512eb3c02",
+      "generate_missing_progress": true
+    },
+    {
+      "key": "Order/O16/place_block_mat_episode_000002",
+      "suite": "Order",
+      "task_id": "O16",
+      "sample_id": "place_block_mat_episode_000002",
+      "split": "train",
+      "frames": 1068,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/main_view/episode_000002.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/left_view/episode_000002.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/right_view/episode_000002.mp4"
+      ],
+      "video_hashes": [
+        "4dce200b60e4a6334186b7077afa6c39d0c83270c957ffa18039dbbe3a049d89",
+        "9ababbac4f334e0ba915d7145c0e909136e70a66cae36cae0319f01188fc0355",
+        "08799e68a94da131cfa138aa552a384d1692ffd6ab55ac6c4b958cd5608ab077"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/progress/episode_000002.progress.csv",
+      "progress_sha256": "ebcd256475f600ad98f53d73ec8305b8e8ec61cde976939d5a54882c66e2c485",
+      "task_prompt": "Pick up the blocks from the blue mat and place them on the green mat, then put them back on the original mat, starting from left to right.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O16/place_block_mat_episode_000002",
+      "metadata_sha256": "63c2eaca8c16475832274acc05fa238205005bd4a7bb494f58fb940f4c1ce526",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O16/place_block_mat_episode_000016",
+      "suite": "Order",
+      "task_id": "O16",
+      "sample_id": "place_block_mat_episode_000016",
+      "split": "train",
+      "frames": 1066,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/main_view/episode_000016.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/left_view/episode_000016.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/right_view/episode_000016.mp4"
+      ],
+      "video_hashes": [
+        "6c6a791fcad715b58cd49cdeaf3db7392d33075bae528acd86ff7e9b12603f1d",
+        "612ae172af86af848810cc4823e60a9e65bff545a76da0d99a06388f8503afe1",
+        "7c3cc3e0b1d26bc09b6973ee57d3028a29a2c1094a053a7b455a60e8d1e6e2b3"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/progress/episode_000016.progress.csv",
+      "progress_sha256": "3a31668067aa734d7b14a38c03d9702460a451d5be472576742804d8a33a3f92",
+      "task_prompt": "Pick up the blocks from the blue mat and place them on the green mat, then put them back on the original mat, starting from left to right.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O16/place_block_mat_episode_000016",
+      "metadata_sha256": "63c2eaca8c16475832274acc05fa238205005bd4a7bb494f58fb940f4c1ce526",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O16/place_block_mat_episode_000022",
+      "suite": "Order",
+      "task_id": "O16",
+      "sample_id": "place_block_mat_episode_000022",
+      "split": "train",
+      "frames": 1086,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/main_view/episode_000022.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/left_view/episode_000022.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/right_view/episode_000022.mp4"
+      ],
+      "video_hashes": [
+        "36f99359c7b9e32941404c2c42fe13202de2ece1d03a1ca8773a1c291847c778",
+        "48a5f54220fe8e50aad33cc04c15a40e744491cdac52d138425911dab4ad6efb",
+        "49579c459c18e1a5b9b9ddae9cf0447b0569d4e3336bec097bc7d4b86de41085"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/progress/episode_000022.progress.csv",
+      "progress_sha256": "f93b6d49a633bda2f35e09e1c2b7948716270a002b0d50c7d794bddd73f357de",
+      "task_prompt": "Pick up the blocks from the blue mat and place them on the green mat, then put them back on the original mat, starting from left to right.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O16/place_block_mat_episode_000022",
+      "metadata_sha256": "63c2eaca8c16475832274acc05fa238205005bd4a7bb494f58fb940f4c1ce526",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O16/place_block_mat_episode_000038",
+      "suite": "Order",
+      "task_id": "O16",
+      "sample_id": "place_block_mat_episode_000038",
+      "split": "train",
+      "frames": 1062,
+      "fps": 30.0,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/main_view/episode_000038.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/left_view/episode_000038.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/videos/right_view/episode_000038.mp4"
+      ],
+      "video_hashes": [
+        "e0ba4394aeb6927f654bc5436d3adc08e6354ef2f03e086ee8ce70b6e5f25174",
+        "bba574c7178ead14dcb5eadc7a9da2bc7edb961ce2e4c027462d9e172ea8c3bf",
+        "b18eb764a795bc4013da44c7e74821519f024b8ad832e401860ee265836e3a29"
+      ],
+      "progress_path": "/cache/cvpzhr/datasets/ProPriMem/Order/Order/16-place_block_mat/progress/episode_000038.progress.csv",
+      "progress_sha256": "59672e88df7ab5a96ceb3be5c1832b143597fac45d38c9406704359037875218",
+      "task_prompt": "Pick up the blocks from the blue mat and place them on the green mat, then put them back on the original mat, starting from left to right.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O16/place_block_mat_episode_000038",
+      "metadata_sha256": "63c2eaca8c16475832274acc05fa238205005bd4a7bb494f58fb940f4c1ce526",
+      "generate_missing_progress": false
+    },
+    {
+      "key": "Order/O18/evomind_O18_episode_000014",
+      "suite": "Order",
+      "task_id": "O18",
+      "sample_id": "evomind_O18_episode_000014",
+      "split": "train",
+      "frames": 1593,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/18-inspect_three_spray_bottles_left_to_right/videos/main_view/episode_000014.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/18-inspect_three_spray_bottles_left_to_right/videos/left_view/episode_000014.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/18-inspect_three_spray_bottles_left_to_right/videos/right_view/episode_000014.mp4"
+      ],
+      "video_hashes": [
+        "63b07219473858da4913f3b19a51771f2ebc1f3499858eac06f4f7483f1c0eb5",
+        "8277aceb3581f6656814119330ae92528b1e866fd522660618677e5217bb2118",
+        "f1e4e848c42ead7d3639408368bce44e47afcb87456f010cef2c91d896c065bc"
+      ],
+      "progress_path": "/cache/cvpzhr/setup/forest-order-10pct-legacy-e1-20261114/labels/Order/O18/evomind_O18_episode_000014/episode_000014.progress.csv",
+      "progress_sha256": null,
+      "task_prompt": "Inspect three spray bottles from left to right. Take each bottle out of the rack and return it to its original position before moving on to the next bottle.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O18/evomind_O18_episode_000014",
+      "metadata_sha256": "99aff55706f96d39ff63593687ca7bfe600699d8e052aba413aef76d84c1d4e8",
+      "generate_missing_progress": true
+    },
+    {
+      "key": "Order/O18/evomind_O18_episode_000017",
+      "suite": "Order",
+      "task_id": "O18",
+      "sample_id": "evomind_O18_episode_000017",
+      "split": "train",
+      "frames": 1833,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/18-inspect_three_spray_bottles_left_to_right/videos/main_view/episode_000017.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/18-inspect_three_spray_bottles_left_to_right/videos/left_view/episode_000017.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/18-inspect_three_spray_bottles_left_to_right/videos/right_view/episode_000017.mp4"
+      ],
+      "video_hashes": [
+        "e2b16904299122ddb29bbbf415e9fc0841e119de51e86adf5f376df24f5c5b27",
+        "175a32c9025b81e1049da298f6e07a5e52c00e0fe60ffb46feb1cbdd2e6a85dd",
+        "e44df23cbee46dc448fc3a737a481909b4cec573d0f306ab5dfc6505cb31f9f1"
+      ],
+      "progress_path": "/cache/cvpzhr/setup/forest-order-10pct-legacy-e1-20261114/labels/Order/O18/evomind_O18_episode_000017/episode_000017.progress.csv",
+      "progress_sha256": null,
+      "task_prompt": "Inspect three spray bottles from left to right. Take each bottle out of the rack and return it to its original position before moving on to the next bottle.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O18/evomind_O18_episode_000017",
+      "metadata_sha256": "99aff55706f96d39ff63593687ca7bfe600699d8e052aba413aef76d84c1d4e8",
+      "generate_missing_progress": true
+    },
+    {
+      "key": "Order/O18/evomind_O18_episode_000023",
+      "suite": "Order",
+      "task_id": "O18",
+      "sample_id": "evomind_O18_episode_000023",
+      "split": "train",
+      "frames": 1351,
+      "fps": 30,
+      "videos": [
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/18-inspect_three_spray_bottles_left_to_right/videos/main_view/episode_000023.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/18-inspect_three_spray_bottles_left_to_right/videos/left_view/episode_000023.mp4",
+        "/cache/cvpzhr/datasets/ProPriMem/Order/Order/18-inspect_three_spray_bottles_left_to_right/videos/right_view/episode_000023.mp4"
+      ],
+      "video_hashes": [
+        "52daf288037bb6e71940a54e0faa9f1b5687eff1910256b4605e5059759f730d",
+        "f870c2b794fff1819f3e0f14b68beaa03ad918c677bd8c406c93c919d023f624",
+        "40b27acddb022bf03390e6eceac9aaf0d7afb48b661c326674678c1b36528026"
+      ],
+      "progress_path": "/cache/cvpzhr/setup/forest-order-10pct-legacy-e1-20261114/labels/Order/O18/evomind_O18_episode_000023/episode_000023.progress.csv",
+      "progress_sha256": null,
+      "task_prompt": "Inspect three spray bottles from left to right. Take each bottle out of the rack and return it to its original position before moving on to the next bottle.",
+      "output": "/cache/cvpzhr/datasets/forest-order-10pct-clip-depth-5fps-20261114/train/Order/O18/evomind_O18_episode_000023",
+      "metadata_sha256": "99aff55706f96d39ff63593687ca7bfe600699d8e052aba413aef76d84c1d4e8",
+      "generate_missing_progress": true
+    }
+  ],
+  "created": 1794653199.1183217
+}
