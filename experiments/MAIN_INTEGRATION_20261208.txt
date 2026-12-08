@@ -1,0 +1,44 @@
+Experiment branch integration into main (2026-12-08)
+
+main includes both published source branches:
+  externmem-histoken-streamforest: b06a040e20ff47181783c4b3f9d0bd6d2ec40a91
+  ForestCoT: 3f36248a89547ed16c956de02b92d36320a264d0
+The previous main was d930a350f6aa840614ff60e30ec1f932ba29eb87.
+The original branches remain available; their historical commits are retained
+as merge parents. No model weights or experiment outputs are generated here.
+
+The dated LOCAL_CODE_RECOVERY_20261208.txt describes the initial publication
+on two separate branches. Both sets of sources are now accessible from main.
+Existing source recovery manifests remain receipts for those original branch
+commits, not hashes of every file after integration. In particular, the shared
+model/training/runtime code was reconciled rather than replacing either side.
+
+The 20261109 A100 archive inventories combine the original FoREST and Robometer
+entries. All 3618 referenced file hashes were checked against the merged tree.
+The original 35 recovered Python experiment files retain their published bytes.
+
+Training and evaluation contracts
+
+* Default prediction_mode="bins" retains the original progress-bin head and
+  mem-lite-streamforest-v1 checkpoint format. Use mem_lite.evaluate.
+* prediction_mode="multitask_text" selects independent stage/progress text
+  supervision. See mem_lite/cot/README.md and use mem_lite.cot.evaluate.
+* Shared training retains event-split checks, optional warmup/cosine scheduling,
+  initialization audits, deterministic draw plans/history dropout, resource-stop
+  checkpoints, RNG restoration and configurable checkpoint retention.
+* Text-task expansion counts each original draw once in the sampling audit.
+  The backbone retains the validated FOREST_NATIVE_GATED_NORM override.
+
+Merge validation (CPU, without starting a GPU job)
+
+132 mem_lite tests and 4 protocol/resume tests passed on the merged source.
+
+  python -m pytest mem_lite/tests -q
+  python -m unittest experiments.group5_memoryfps_20261115.test_protocol \
+    experiments.group5_throughput_20261115.test_resume_portable -v
+
+The checks cover tiny real Qwen forward/backward and checkpoint round trips,
+cached versus streaming predictions, causal histories, event splitting,
+training draw/dropout compatibility, and the frame-rate/resume protocols.
+External A100 datasets, checkpoints and frozen execution receipts remain
+prerequisites for rerunning the historical experiments.

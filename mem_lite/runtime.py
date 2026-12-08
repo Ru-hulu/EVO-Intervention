@@ -18,15 +18,22 @@ def to_device(batch, device):
 
 def load_checkpoint(path, device="cuda", model_path=None, *, event_split_method=None):
     checkpoint = torch.load(path, map_location="cpu", weights_only=True)
-    if checkpoint["format"] != CHECKPOINT_FORMAT:
+    from mem_lite.cot.data import OUTPUT_CONTRACT, PROMPTS
+    from mem_lite.cot.model import ForestCoTModel
+
+    text_mode = checkpoint["format"] == ForestCoTModel.checkpoint_format
+    if checkpoint["format"] != CHECKPOINT_FORMAT and not text_mode:
         raise ValueError("需要 StreamForest 进度模型检查点")
     config = checkpoint["config"]
     validate_history_source(config["history_source"], config.get("event_split_method"))
     validate_history_source(config["history_source"], event_split_method)
+    if text_mode and (config["output_contract"] != OUTPUT_CONTRACT or config["text_prompts"] != PROMPTS):
+        raise ValueError("文本提示词或输出格式与检查点不一致")
     base = model_path or config["model_path"]
     verify_vision_source(base, config["history_source"])
     dtype = torch.bfloat16 if torch.device(device).type == "cuda" else torch.float32
-    model = M3ProgressPredictor(base, dtype=dtype, **{**config["model"], "gradient_checkpointing": False}).to(device)
+    model = (ForestCoTModel if text_mode else M3ProgressPredictor)(
+        base, dtype=dtype, **{**config["model"], "gradient_checkpointing": False}).to(device)
     load_trainable_state(model, checkpoint["model"])
     processor = AutoProcessor.from_pretrained(base, max_pixels=config["max_pixels"], local_files_only=True)
     return model.eval(), processor, config
@@ -55,10 +62,16 @@ class StreamingProgressPredictor:
         self.stream.reset()
 
     @torch.no_grad()
-    def __call__(self, images, frame_index, episode_id, task_prompt):
+    def observe(self, images, frame_index, episode_id, task_prompt):
         images = fill_views(images)
         history = self.stream.step(images[0], frame_index, episode_id, task_prompt)
-        inputs = self.collator([{"images": images, "task_prompt": task_prompt, "history_tokens": history}])
+        return {"images": images, "task_prompt": task_prompt, "history_tokens": history}
+
+    @torch.no_grad()
+    def __call__(self, images, frame_index, episode_id, task_prompt):
+        sample = self.observe(images, frame_index, episode_id, task_prompt)
+        inputs = self.collator([sample])
         result = self.model(to_device(inputs, self.device))
+        history = sample["history_tokens"]
         result["history_length"] = 0 if history is None else len(history)
         return result
