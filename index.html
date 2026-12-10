@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POMDP-Bench: Evaluating Progress Estimation in Partially Observable Robot Tasks</title>
+  <meta name="description" content="POMDP-Bench: 53 tasks, 2,209 episodes, and 2.11M fine-grained stage-annotated timesteps for evaluating progress reward models in partially observable robot tasks.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-mark" href="#overview">
+        <span class="brand-dots" aria-hidden="true">
+          <span style="background:var(--count)"></span>
+          <span style="background:var(--order)"></span>
+          <span style="background:var(--state)"></span>
+          <span style="background:var(--deviation)"></span>
+        </span>
+        <span>POMDP-Bench</span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#overview" class="active">Overview</a>
+        <a href="#suites">Suites &amp; Tasks</a>
+        <a href="#labeling">Labeling</a>
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#findings">Findings</a>
+        <a href="#takeaways">Takeaways</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="overview" class="hero">
+      <div class="container">
+        <div class="hero-header">
+          <div class="venue-pill">Project Page · POMDP-Bench</div>
+          <h1><span class="accent">POMDP-Bench</span>: Evaluating Progress Estimation in Partially Observable Robot Tasks</h1>
+          <p class="authors-line">Bo Zhao &nbsp;·&nbsp; Contributors</p>
+          <p class="affil-line">GitHub Repository: <a href="https://github.com/Ru-hulu/EVO-Intervention" target="_blank" rel="noopener">github.com/Ru-hulu/EVO-Intervention</a></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#overview" aria-disabled="true" title="Paper PDF link will be added upon release">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Paper (PDF · Coming Soon)
+            </a>
+            <a class="btn" href="https://github.com/Ru-hulu/EVO-Intervention" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              Code (GitHub)
+            </a>
+            <a class="btn" id="btn-hf" href="https://huggingface.co/datasets/MINT-SJTU/ProPriMem/tree/main" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8.5 14.2c1 1.5 2.2 2.2 3.5 2.2s2.5-.7 3.5-2.2"/><circle cx="9" cy="10" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1" fill="currentColor" stroke="none"/></svg>
+              Dataset (Hugging Face)
+            </a>
+          </div>
+        </div>
+
+        <!-- KPI Strip -->
+        <div class="kpi-strip" id="kpi-strip"></div>
+
+        <!-- Synchronized Video + Curve Teaser -->
+        <div class="card">
+          <div class="teaser-grid">
+            <div class="video-stage" id="hero-video-stage" style="cursor:pointer" title="Click to play / pause synchronized demo">
+              <video id="hero-sync-video" muted playsinline preload="auto" poster="assets/media/c02-press-button-poster.jpg">
+                <source src="assets/media/c02-press-button.mp4" type="video/mp4">
+              </video>
+              <span class="video-overlay-tag">Interactive Teaser · C02 Press Button Repeatedly</span>
+              <span class="video-center-play" aria-hidden="true">▶</span>
+            </div>
+            <div class="sync-panel">
+              <div class="sync-header">
+                <div>
+                  <h3>Task Progress Estimation</h3>
+                  <p>Given a robot's visual observations and task instruction, a progress reward model (PRM) predicts task completion progress from 0% to 100% at every timestep. In partially observable tasks like pressing a button repeatedly, individual frames look identical—so accurate estimation depends on execution history.</p>
+                </div>
+                <div class="readout-pills">
+                  <span class="readout-pill"><span class="swatch-dashed"></span>GT <span id="readout-gt">0.0%</span></span>
+                  <span class="readout-pill" style="color:var(--forest)"><span class="swatch" style="background:var(--forest)"></span>FoREST <span id="readout-forest">0.0%</span></span>
+                  <span class="readout-pill" style="color:var(--robometer)"><span class="swatch" style="background:var(--robometer)"></span>Robometer <span id="readout-robometer">0.0%</span></span>
+                </div>
+              </div>
+
+              <div class="chart-box">
+                <svg id="hero-sync-chart" viewBox="0 0 720 250" role="img" aria-label="Synchronized task progress prediction curve for Ground Truth, FoREST, and Robometer">
+                  <defs>
+                    <clipPath id="sync-reveal-clip">
+                      <rect id="sync-clip-rect" x="74" y="0" width="628" height="250"></rect>
+                    </clipPath>
+                  </defs>
+                  <g id="sync-grid"></g>
+                  <!-- Ghost full trajectories -->
+                  <path id="sync-ghost-gt" fill="none" stroke="#1f2928" stroke-width="2" stroke-dasharray="6 5" opacity="0.22"></path>
+                  <path id="sync-ghost-robo" fill="none" stroke="#0072b2" stroke-width="2" opacity="0.22"></path>
+                  <path id="sync-ghost-forest" fill="none" stroke="#d55e00" stroke-width="2.2" opacity="0.22"></path>
+                  <!-- Revealed trajectories up to cursor -->
+                  <g clip-path="url(#sync-reveal-clip)">
+                    <path id="sync-active-gt" fill="none" stroke="#1f2928" stroke-width="2.4" stroke-dasharray="6 5"></path>
+                    <path id="sync-active-robo" fill="none" stroke="#0072b2" stroke-width="2.3"></path>
+                    <path id="sync-active-forest" fill="none" stroke="#d55e00" stroke-width="2.8"></path>
+                  </g>
+                  <line id="sync-cursor" x1="74" x2="74" y1="16" y2="198" stroke="#2d5856" stroke-width="1.6" stroke-dasharray="3 3"></line>
+                  <circle id="sync-dot-gt" r="4.2" fill="#1f2928" stroke="#fff" stroke-width="1.5"></circle>
+                  <circle id="sync-dot-robo" r="4.2" fill="#0072b2" stroke="#fff" stroke-width="1.5"></circle>
+                  <circle id="sync-dot-forest" r="4.6" fill="#d55e00" stroke="#fff" stroke-width="1.5"></circle>
+                </svg>
+              </div>
+
+              <div class="sync-controls">
+                <button id="hero-play-btn" class="play-btn" type="button">Play</button>
+                <input id="hero-seek-slider" type="range" min="0" max="16.23" value="0" aria-label="Seek video and curve">
+                <span id="hero-sync-clock" class="sync-clock">0.0 / 16.2s</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Benchmark Overview Figure + TL;DR -->
+        <div class="card overview-card">
+          <div class="figure-frame js-zoom" data-caption="Figure 1: Overview of POMDP-Bench across four cognitive suites — Count, State, Order, and Deviation.">
+            <img src="assets/figures/Bench_Overview_web.png" alt="Overview of POMDP-Bench showing Count, State, Order, and Deviation suites">
+            <span class="zoom-hint">Click to zoom</span>
+          </div>
+          <div class="tldr-box">
+            <strong>TL;DR —</strong> Most progress reward models (PRMs) are evaluated on Markovian tasks where a single frame reveals task progress. <strong>POMDP-Bench</strong> introduces <strong>2,209 trajectories across 53 history-dependent tasks</strong> (4 suites + dense stage-conditioned progress labels) and evaluates <strong>7 PRMs across 9 metrics</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FOUR-SUITE INTERACTIVE EXPLORER -->
+    <section id="suites">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Four Suites for Partially Observable Markov Processes</h2>
+          </div>
+        </div>
+
+        <div class="suite-tabs" id="suite-tabs" role="tablist"></div>
+        <div class="card" id="suite-panel"></div>
+
+        <!-- Collapsible 53-Task Inventory -->
+        <details class="math-details" id="inventory-details" style="margin-top:20px">
+          <summary>
+            <span>Explore Full 53-Task Inventory (Count · State · Order · Deviation)</span>
+            <span style="font-size:12px; color:var(--ink-muted)">Click to expand / filter</span>
+          </summary>
+          <div class="math-body" style="padding-top:16px">
+            <div class="inventory-controls">
+              <div class="filter-pills" id="inventory-filters">
+                <button class="pill-btn active" data-filter="all" type="button">All (53)</button>
+                <button class="pill-btn" data-filter="count" type="button">Count (15)</button>
+                <button class="pill-btn" data-filter="state" type="button">State (11)</button>
+                <button class="pill-btn" data-filter="order" type="button">Order (16)</button>
+                <button class="pill-btn" data-filter="deviation" type="button">Deviation (11)</button>
+              </div>
+              <div style="display:flex; align-items:center; gap:12px">
+                <span id="inventory-count" style="font-size:12.5px; color:var(--ink-muted)"></span>
+                <input id="inventory-search" class="search-input" type="search" placeholder="Search task ID, name, or prompt…">
+              </div>
+            </div>
+            <div class="table-wrap" style="max-height:460px; overflow-y:auto">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="align-left">ID</th>
+                    <th class="align-left">Suite</th>
+                    <th class="align-left">Task</th>
+                    <th>Eps.</th>
+                    <th>Stages</th>
+                    <th class="align-left">Prompt / Deviation Description</th>
+                  </tr>
+                </thead>
+                <tbody id="inventory-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 3. STAGE-CONDITIONED VISUAL PROGRESS LABELING -->
+    <section id="labeling">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Stage-Conditioned Visual Progress Labeling</h2>
+            <p class="section-desc">Conventional step-linear or outcome-return labels falsely rise during stalls and distort earlier valid steps when a failure occurs. Our stage-conditioned visual change formulation models stalls and reversals faithfully.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="labeling-grid">
+            <div>
+              <div style="font-size:14px; font-weight:700; margin-bottom:10px">Conventional Labeling vs. Stage-Conditioned Labeling</div>
+              <div class="chart-box" style="padding:14px">
+                <svg viewBox="0 0 560 250" role="img" aria-label="Comparison between conventional linear labeling and stage-conditioned visual progress labeling on a trajectory with stall and rollback">
+                  <rect x="195" y="18" width="110" height="178" fill="#fbf5e4" rx="4"></rect>
+                  <rect x="335" y="18" width="85" height="178" fill="#faf0f2" rx="4"></rect>
+                  <text x="250" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#8a6512">Stall / Redundant</text>
+                  <text x="377" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#994b57">Rollback ↓</text>
+                  <line x1="48" x2="540" y1="196" y2="196" stroke="#d5dcd8"></line>
+                  <line x1="48" x2="540" y1="107" y2="107" stroke="#ecefed"></line>
+                  <line x1="48" x2="540" y1="18" y2="18" stroke="#ecefed"></line>
+                  <text x="40" y="200" text-anchor="end" font-size="10.5" fill="#6e7d7b">0.0</text>
+                  <text x="40" y="111" text-anchor="end" font-size="10.5" fill="#6e7d7b">0.5</text>
+                  <text x="40" y="22" text-anchor="end" font-size="10.5" fill="#6e7d7b">1.0</text>
+                  <text x="294" y="218" text-anchor="middle" font-size="11" fill="#6e7d7b">Execution Time t</text>
+                  <path d="M48,196 L540,18" fill="none" stroke="#9aa7a5" stroke-width="2.2" stroke-dasharray="6 5"></path>
+                  <path d="M48,196 L195,152 L305,124 L335,116 L420,148 L540,136" fill="none" stroke="#994b57" stroke-width="2" stroke-dasharray="3 4" opacity="0.85"></path>
+                  <path d="M48,196 C100,184 145,146 195,126 L305,126 L335,96 L420,134 C465,102 500,48 540,18" fill="none" stroke="#2d5856" stroke-width="3.2" stroke-linecap="round"></path>
+                  <line x1="56" x2="78" y1="238" y2="238" stroke="#2d5856" stroke-width="3"></line>
+                  <text x="84" y="242" font-size="11.5" font-weight="700" fill="#1a2423">Ours (Stage-Conditioned)</text>
+                  <line x1="250" x2="272" y1="238" y2="238" stroke="#9aa7a5" stroke-width="2.2" stroke-dasharray="6 5"></line>
+                  <text x="278" y="242" font-size="11.5" fill="#4a5957">Step-Linear</text>
+                  <line x1="376" x2="398" y1="238" y2="238" stroke="#994b57" stroke-width="2" stroke-dasharray="3 4"></line>
+                  <text x="404" y="242" font-size="11.5" fill="#4a5957">Outcome-Return (Failed)</text>
+                </svg>
+              </div>
+              <p class="plot-caption">Our formulation stays flat when the robot pauses or repeats a completed action, decreases during execution reversals, and keeps valid prefix progress consistent between successful and failed episodes.</p>
+            </div>
+
+            <div>
+              <div class="step-list">
+                <div class="step-item">
+                  <div class="step-num">1</div>
+                  <div>
+                    <h4>Tie Progress to Visible Change, Not Elapsed Time</h4>
+                    <p>Instead of increasing progress linearly at every step, we let real visual motion drive progress updates—so when the robot pauses or hesitates, labeled progress naturally stays flat.</p>
+                  </div>
+                </div>
+                <div class="step-item">
+                  <div class="step-num">2</div>
+                  <div>
+                    <h4>Separate Valid Progress from Mistakes via Stage Labels</h4>
+                    <p>Visual movement alone cannot tell whether an action advances the task or repeats an old step. Fine-grained stage boundaries identify valid subtasks, keeping redundant retries flat and pulling progress back on errors.</p>
+                  </div>
+                </div>
+                <div class="step-item">
+                  <div class="step-num">3</div>
+                  <div>
+                    <h4>Keep Subtasks Balanced &amp; Failure Prefixes Fair</h4>
+                    <p>Repeated attempts of the same subtask carry consistent weight, and a late failure never retroactively penalizes valid earlier progress—yielding faithful supervision for both successful and suboptimal runs.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE LEADERBOARD -->
+    <section id="leaderboard">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Interactive PRM Leaderboard</h2>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px">
+            <div class="lb-tabs" id="lb-tabs">
+              <button class="lb-tab active" data-lb="fullshot" type="button">Full-Shot (State / Order / Count)</button>
+              <button class="lb-tab" data-lb="deviation" type="button">Deviation (Failure &amp; Recovery)</button>
+              <button class="lb-tab" data-lb="perturb" type="button">Temporal Perturbations</button>
+              <button class="lb-tab" data-lb="zeroshot" type="button">Zero-Shot</button>
+            </div>
+            <div class="mode-switch" id="perturb-subtabs" style="display:none; margin-bottom:14px">
+              <button class="sub-pill active" data-sub="perturb_static" type="button">Static Insertion</button>
+              <button class="sub-pill" data-sub="perturb_rewind" type="button">Rewind &amp; Replay</button>
+            </div>
+          </div>
+
+          <div class="lb-meta">
+            <strong id="lb-title" style="font-size:15px"></strong>
+            <p id="lb-note"></p>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead id="lb-thead"></thead>
+              <tbody id="lb-tbody"></tbody>
+            </table>
+          </div>
+
+          <div style="margin-top:22px">
+            <div class="metrics-head">
+              <div class="metrics-title">Evaluation Metrics (9 Metrics)</div>
+            </div>
+            <div class="metrics-grid" id="metrics-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DIAGNOSTIC FINDINGS -->
+    <section id="findings">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>What Breaks When PRMs Meet POMDPs?</h2>
+            <p class="section-desc">On clean, successful trajectories, memory-augmented PRMs already look remarkably accurate—but because successful executions move steadily forward, strong performance may simply come from a monotonic shortcut that equates elapsed time with progress. To test whether models truly track task progress under unexpected execution—or merely smooth over abnormal segments by relying on shortcuts—we probe them with static pauses, rewind-and-replay trajectories, failure-and-recovery behaviors, and heavier memory loads.</p>
+          </div>
+        </div>
+
+        <!-- Finding 1 -->
+        <article class="card finding-card">
+          <div class="finding-head">
+            <span class="finding-badge">Finding 1</span>
+            <h3>Memory-augmented PRMs still exploit a temporal shortcut</h3>
+          </div>
+          <p class="finding-lead">
+            If a model truly understands task progress, rewinding part of a video should make its predicted progress move backward before rising again on replay. Instead, when we insert rewind-and-replay segments to separate elapsed time from actual progress, both <strong>FoREST</strong> and <strong>Robometer</strong> still appear strong over the full episode while breaking down inside the rewind windows—with FoREST smoothing almost straight upward even as the robot moves in reverse (Phase II).
+          </p>
+          <div class="figure-frame js-zoom" data-caption="Figure 3: C07 (Pick and place a bowl 3×) under two rewind-replay perturbations. Shaded bands mark I: Forward, II: Reverse, and III: Replay.">
+            <img src="assets/figures/rewind-three-phases-C07-episode383-unified.png" alt="Rewind perturbation three-phase progress curves on C07 episode 383">
+            <span class="zoom-hint">Click to zoom</span>
+          </div>
+          <div class="callout-strip">
+            <div class="callout-tile">
+              <div class="ct-label">FoREST · Order Rewind</div>
+              <div class="ct-val" style="color:var(--forest)">0.988 → 0.694</div>
+              <div class="ct-note">Full VOC-S vs. local rewind-window VOC-S (CC)</div>
+            </div>
+            <div class="callout-tile">
+              <div class="ct-label">Robometer · Count Rewind</div>
+              <div class="ct-val" style="color:var(--robometer)">0.848 → 0.550</div>
+              <div class="ct-note">Tracks partial drops, yet still rises during reverse playback</div>
+            </div>
+            <div class="callout-tile">
+              <div class="ct-label">ProcVLM · Short Window</div>
+              <div class="ct-val" style="color:var(--procvlm)">0.024 / −0.017</div>
+              <div class="ct-note">Recent 8 frames are insufficient to disambiguate POMDP state</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Finding 2 -->
+        <article class="card finding-card">
+          <div class="finding-head">
+            <span class="finding-badge" style="background:var(--deviation-soft); color:var(--deviation)">Finding 2</span>
+            <h3>A sharp trade-off between plateau smoothness and failure sensitivity</h3>
+          </div>
+          <p class="finding-lead">
+            In real deployment, robots stall, repeat actions, or make mistakes before recovering—so a reliable PRM must stay flat during redundant steps yet drop promptly when a failure happens. On our <strong>Deviation</strong> suite, we find a sharp trade-off: <strong>FoREST</strong> produces smooth, steady curves across redundant plateaus but reacts slowly to actual rollbacks (<code>FPL = 0.4158</code>), whereas <strong>Robometer</strong> is noisier overall yet catches failure onset 3× earlier (<code>FPL = 0.1356</code>) and recognizes task completion much more reliably without seeing a goal frame (<code>0.9289</code>).
+          </p>
+          <div class="figure-frame js-zoom" data-caption="Figure 2: R02 (Zipper pencil case inspection) with a redundant inspection of the second bag. Ground truth stays flat during repetition and resumes afterward.">
+            <img src="assets/figures/recovery-forest-min-mae-episode-000029-unified.png" alt="Progress estimates from five PRMs on R02 redundant pencil case inspection trajectory">
+            <span class="zoom-hint">Click to zoom</span>
+          </div>
+          <div class="callout-strip">
+            <div class="callout-tile">
+              <div class="ct-label">Failure Point Localization (FPL ↓)</div>
+              <div class="ct-val" style="color:var(--robometer)">0.1356 <span style="font-size:13px; color:var(--ink-muted)">vs. 0.4158</span></div>
+              <div class="ct-note">Robometer detects failure drops far earlier than FoREST</div>
+            </div>
+            <div class="callout-tile">
+              <div class="ct-label">Completion Endpoint (no goal frame ↑)</div>
+              <div class="ct-val" style="color:var(--brand)">0.9289 <span style="font-size:13px; color:var(--ink-muted)">vs. 0.7869</span></div>
+              <div class="ct-note">Robometer benefits from explicit terminal completion pretraining</div>
+            </div>
+            <div class="callout-tile">
+              <div class="ct-label">Overall Trend on Deviation (VOC-S ↑)</div>
+              <div class="ct-val" style="color:var(--forest)">0.9807 <span style="font-size:13px; color:var(--ink-muted)">vs. 0.9526</span></div>
+              <div class="ct-note">FoREST leads full-episode ranking &amp; low Drift MAE (0.0474)</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Finding 3 -->
+        <article class="card finding-card">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:10px">
+            <div class="finding-head" style="margin-bottom:0">
+              <span class="finding-badge" style="background:var(--order-soft); color:var(--order)">Finding 3</span>
+              <h3>Growing memory burden degrades progress estimation</h3>
+            </div>
+            <div class="filter-pills" id="f3-toggle">
+              <button class="pill-btn active" data-f3="main" type="button">Nonuniform Density + Duration</button>
+              <button class="pill-btn" data-f3="uniform" type="button">Uniform 6–30 FPS (Appendix)</button>
+            </div>
+          </div>
+          <p class="finding-lead">
+            Longer robot tasks and denser video streams require a PRM to remember far more visual history without losing earlier milestones. When we gradually increase frame density (<code>L1→L5</code>, 6 to 18 avg. FPS) or evaluate longer trajectories (<code>20s–140s</code>), <strong>FoREST</strong> retains richer detail and stays ahead overall, but degrades faster as repeated memory compression blurs earlier events; <strong>Robometer</strong> handles longer streams more steadily via fixed uniform sampling, at the cost of coarser visual detail.
+          </p>
+
+          <div class="dual-plots" id="f3-main-plots">
+            <div>
+              <div class="figure-frame js-zoom" data-caption="Figure 4: Nonuniform Frame-Rate Densification (L1–L5, 6 to 18 avg. FPS) across 60 validation trajectories.">
+                <img src="assets/figures/density-all60-metric-comparison-single-column.png" alt="Nonuniform densification metric comparison L1 to L5">
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <p class="plot-caption"><strong>Observation Density (L1–L5):</strong> Raising frame rates in selected segments increases incoming tokens while holding task duration fixed.</p>
+            </div>
+            <div>
+              <div class="figure-frame js-zoom" data-caption="Figure 5: Progress estimation metrics across task durations (20s–140s) at a fixed 5 FPS input rate.">
+                <img src="assets/figures/task-duration-smoothed-single-column.png" alt="Task duration smoothed curves from 20s to 140s">
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <p class="plot-caption"><strong>Task Duration (5 FPS):</strong> Longer trajectories accumulate more frames and steadily lower VOC-P, VOC-S, and Value Stability.</p>
+            </div>
+          </div>
+
+          <div id="f3-uniform-plot" style="display:none">
+            <div class="figure-frame js-zoom" data-caption="Appendix Figure 7: Uniform frame-rate resampling from 6 to 30 FPS across 60 trajectories from 30 tasks.">
+              <img src="assets/figures/uniform_frame_rate_vector.png" alt="Uniform frame-rate resampling 6 to 30 FPS">
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <p class="plot-caption"><strong>Uniform Resampling (6–30 FPS):</strong> Robometer's fixed uniform samples remain almost invariant to uniform FPS changes, motivating our nonuniform densification test above.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. PRACTICAL TAKEAWAYS -->
+    <section id="takeaways">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Four Takeaways for Future Memory-Augmented PRMs</h2>
+          </div>
+        </div>
+        <div class="takeaways-grid" id="takeaways-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="margin-bottom:6px"><strong>POMDP-Bench</strong> — Evaluating Progress Estimation in Partially Observable Robot Tasks</div>
+      <div>Source &amp; evaluation code: <a href="https://github.com/Ru-hulu/EVO-Intervention" target="_blank" rel="noopener">Ru-hulu/EVO-Intervention</a></div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Figure Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed figure viewer">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close">×</button>
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-cap" id="lightbox-cap"></div>
+    </div>
+  </div>
+
+  <script src="assets/media/c02-press-button-data.js"></script>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
